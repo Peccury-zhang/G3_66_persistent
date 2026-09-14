@@ -1,7 +1,7 @@
 {
   "type": "posture_pose",
   "version": "1.0",
-  "updated_at": "2026-09-07T12:40:21.262817",
+  "updated_at": "2026-09-14T15:33:38.175391",
   "points": [
     {
       "id": "e2c2f062",
@@ -125,18 +125,18 @@
       "category": "captured",
       "is_builtin": false,
       "created_at": "2026-08-21T17:40:34.798626",
-      "updated_at": "2026-09-07T10:44:59.872993",
-      "yaw_deg": 89.9,
-      "height_mm": 688.1121190218842,
+      "updated_at": "2026-09-14T15:33:38.175297",
+      "yaw_deg": 90.0,
+      "height_mm": 705.1850243891722,
       "forward_mm": 0.0,
-      "bend_deg": -0.29999999999999405,
+      "bend_deg": 0.1000000000000065,
       "velocity_scale": 1.0,
       "motion_mode": 1,
       "motor_angles_deg": [
-        89.9,
-        -32.2,
-        86,
-        -54.1
+        90,
+        -30.3,
+        81.9,
+        -51.5
       ],
       "sort_index": 5,
       "group": "默认组"
@@ -148,18 +148,18 @@
       "category": "captured",
       "is_builtin": false,
       "created_at": "2026-08-21T17:43:26.733373",
-      "updated_at": "2026-08-25T15:24:41.664921",
+      "updated_at": "2026-09-14T14:57:58.362060",
       "yaw_deg": -90.0,
-      "height_mm": 662.5120982598887,
+      "height_mm": 676.1823305104642,
       "forward_mm": 0.0,
-      "bend_deg": -0.09999999999998742,
+      "bend_deg": 0.10000000000000014,
       "velocity_scale": 1.0,
       "motion_mode": 1,
       "motor_angles_deg": [
         -90,
-        -34.2,
-        91.9,
-        -57.8
+        -32.9,
+        88.8,
+        -55.8
       ],
       "sort_index": 6,
       "group": "默认组"
@@ -171,18 +171,18 @@
       "category": "captured",
       "is_builtin": false,
       "created_at": "2026-08-21T17:44:13.623404",
-      "updated_at": "2026-09-07T12:40:21.262713",
+      "updated_at": "2026-09-14T14:41:53.625903",
       "yaw_deg": -90.0,
-      "height_mm": 861.9855347225698,
+      "height_mm": 876.0319059542115,
       "forward_mm": 0.0,
-      "bend_deg": 0.10000000000000253,
+      "bend_deg": 0.6999999999999992,
       "velocity_scale": 1.0,
       "motion_mode": 1,
       "motor_angles_deg": [
         -90,
-        -6.1,
-        25.1,
-        -18.9
+        1.2,
+        10.4,
+        -10.9
       ],
       "sort_index": 7,
       "group": "默认组"
@@ -218,18 +218,18 @@
       "is_builtin": false,
       "sort_index": 9,
       "created_at": "2026-08-27T15:33:13.185936",
-      "updated_at": "2026-08-27T15:33:13.185936",
-      "yaw_deg": 89.59899902343749,
-      "height_mm": 749.989578091144,
-      "forward_mm": 0.017990866275602313,
-      "bend_deg": 0.005493164062500578,
+      "updated_at": "2026-09-14T14:18:32.189793",
+      "yaw_deg": 90.0,
+      "height_mm": 699.5274975281269,
+      "forward_mm": 0.0,
+      "bend_deg": 0.0,
       "velocity_scale": 1.0,
       "motion_mode": 1,
       "motor_angles_deg": [
-        89.5989990234375,
-        -25.72998046875,
-        70.15869140625,
-        -44.4232177734375
+        90,
+        -31,
+        83.3,
+        -52.3
       ],
       "group": "默认组"
     },
@@ -241,18 +241,18 @@
       "is_builtin": false,
       "sort_index": 10,
       "created_at": "2026-08-28T13:42:41.113669",
-      "updated_at": "2026-09-07T10:56:16.954564",
+      "updated_at": "2026-09-14T15:16:55.369278",
       "yaw_deg": 140.0,
-      "height_mm": 688.1121190218842,
+      "height_mm": 701.9121500642791,
       "forward_mm": 0.0,
-      "bend_deg": 0.1000000000000065,
+      "bend_deg": 0.10000000000000014,
       "velocity_scale": 0.3,
       "motion_mode": 1,
       "motor_angles_deg": [
         140,
-        -31.8,
-        86,
-        -54.1
+        -30.6,
+        82.7,
+        -52
       ],
       "group": "默认组"
     }

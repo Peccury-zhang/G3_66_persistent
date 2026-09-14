@@ -1,7 +1,7 @@
 {
   "type": "arm_pose",
   "version": "1.0",
-  "updated_at": "2026-09-13T12:06:23.830256",
+  "updated_at": "2026-09-14T15:39:00.480059",
   "points": [
     {
       "id": "home",
@@ -32,8 +32,8 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "created_at": "2026-09-13T12:06:23.827572",
-      "updated_at": "2026-09-13T12:06:23.827572",
+      "created_at": "2026-09-13T16:24:16.625452",
+      "updated_at": "2026-09-13T16:24:16.625452",
       "sort_index": 0
     },
     {
@@ -165,7 +165,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 8,
+      "sort_index": 9,
       "group": "盲盒放置"
     },
     {
@@ -198,7 +198,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 5,
+      "sort_index": 6,
       "group": "盲盒下2"
     },
     {
@@ -231,7 +231,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 6,
+      "sort_index": 7,
       "group": "盲盒下2"
     },
     {
@@ -264,7 +264,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 4,
+      "sort_index": 5,
       "group": "盲盒下2"
     },
     {
@@ -297,7 +297,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 7,
+      "sort_index": 8,
       "group": "盲盒下2"
     },
     {
@@ -330,7 +330,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 9,
+      "sort_index": 10,
       "group": "盲盒放置"
     },
     {
@@ -363,7 +363,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 10,
+      "sort_index": 11,
       "group": "盲盒放置"
     },
     {
@@ -396,7 +396,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 11,
+      "sort_index": 12,
       "group": "盲盒下1"
     },
     {
@@ -429,7 +429,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 12,
+      "sort_index": 13,
       "group": "盲盒下1"
     },
     {
@@ -462,7 +462,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 13,
+      "sort_index": 14,
       "group": "盲盒下1"
     },
     {
@@ -495,7 +495,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 14,
+      "sort_index": 15,
       "group": "盲盒下1"
     },
     {
@@ -528,7 +528,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 15,
+      "sort_index": 16,
       "group": "盲盒中2"
     },
     {
@@ -561,7 +561,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 16,
+      "sort_index": 17,
       "group": "盲盒中2"
     },
     {
@@ -594,7 +594,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 17,
+      "sort_index": 18,
       "group": "盲盒中2"
     },
     {
@@ -627,7 +627,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 18,
+      "sort_index": 19,
       "group": "盲盒中2"
     },
     {
@@ -660,7 +660,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 19,
+      "sort_index": 20,
       "group": "盲盒中1"
     },
     {
@@ -693,7 +693,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 20,
+      "sort_index": 21,
       "group": "盲盒中1"
     },
     {
@@ -726,7 +726,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 21,
+      "sort_index": 22,
       "group": "盲盒中1"
     },
     {
@@ -759,7 +759,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 22,
+      "sort_index": 23,
       "group": "盲盒中1"
     },
     {
@@ -792,7 +792,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 23,
+      "sort_index": 24,
       "group": "盲盒上1"
     },
     {
@@ -825,7 +825,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 24,
+      "sort_index": 25,
       "group": "盲盒上1"
     },
     {
@@ -858,7 +858,7 @@
       ],
       "velocity": 0.5,
       "acceleration": 0.3,
-      "sort_index": 25,
+      "sort_index": 26,
       "group": "盲盒上1"
     },
     {
@@ -867,7 +867,7 @@
       "description": "",
       "category": "custom",
       "is_builtin": false,
-      "sort_index": 27,
+      "sort_index": 28,
       "created_at": "2026-08-25T18:58:46.575016",
       "updated_at": "2026-08-27T14:39:00.217697",
       "side": "both",
@@ -900,7 +900,7 @@
       "description": "",
       "category": "custom",
       "is_builtin": false,
-      "sort_index": 26,
+      "sort_index": 27,
       "created_at": "2026-08-26T17:30:06.220045",
       "updated_at": "2026-08-31T11:14:38.691957",
       "side": "both",
@@ -934,7 +934,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒放置",
-      "sort_index": 28,
+      "sort_index": 29,
       "created_at": "2026-08-27T15:02:11.142129",
       "updated_at": "2026-08-29T18:15:45.669009",
       "side": "both",
@@ -967,7 +967,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒放置",
-      "sort_index": 29,
+      "sort_index": 30,
       "created_at": "2026-08-27T15:05:36.335662",
       "updated_at": "2026-08-29T18:38:14.261638",
       "side": "both",
@@ -1000,9 +1000,9 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盖章",
-      "sort_index": 32,
+      "sort_index": 33,
       "created_at": "2026-08-27T17:15:40.754707",
-      "updated_at": "2026-09-07T11:36:14.522955",
+      "updated_at": "2026-09-14T15:06:26.234303",
       "side": "both",
       "pose_type": "joint",
       "left_joints": [
@@ -1015,13 +1015,13 @@
         0.2670353755551324
       ],
       "right_joints": [
-        -1.6329149586951583,
-        -1.2401765953703556,
-        1.3799243756756094,
-        -1.5444293009484036,
-        -1.278427711265218,
-        -0.43715060253302285,
-        -0.05950910853901238
+        -1.6254850055699464,
+        -1.234144801817435,
+        1.3774672100958478,
+        -1.536627437376962,
+        -1.2720574299377485,
+        -0.43794049611234037,
+        -0.06162503995935078
       ],
       "velocity": 0.5,
       "acceleration": 0.3
@@ -1033,9 +1033,9 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盖章",
-      "sort_index": 31,
+      "sort_index": 32,
       "created_at": "2026-08-27T17:16:24.454310",
-      "updated_at": "2026-08-27T17:16:24.454310",
+      "updated_at": "2026-09-14T14:18:42.507108",
       "side": "both",
       "pose_type": "joint",
       "left_joints": [
@@ -1048,13 +1048,13 @@
         0.267643811324626
       ],
       "right_joints": [
-        -2.12712921377385,
-        -1.0202974936579254,
-        1.5881592049958317,
-        -1.8800792110398863,
-        -1.1237582393722503,
-        -0.40863943240339345,
-        -0.19944698028944918
+        -2.1240709727360576,
+        -1.0409866600603694,
+        1.5972124879635015,
+        -1.8729444693215096,
+        -1.1393887312840887,
+        -0.4259688546431344,
+        -0.19688320504230034
       ],
       "velocity": 0.5,
       "acceleration": 0.3
@@ -1066,7 +1066,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盖章",
-      "sort_index": 33,
+      "sort_index": 34,
       "created_at": "2026-08-27T17:44:52.243121",
       "updated_at": "2026-08-29T13:58:18.264498",
       "side": "both",
@@ -1099,7 +1099,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盖章",
-      "sort_index": 37,
+      "sort_index": 38,
       "created_at": "2026-08-27T18:24:20.739931",
       "updated_at": "2026-08-27T18:24:20.739931",
       "side": "both",
@@ -1132,7 +1132,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盖章",
-      "sort_index": 38,
+      "sort_index": 39,
       "created_at": "2026-08-27T18:25:20.334613",
       "updated_at": "2026-08-27T18:25:20.334613",
       "side": "both",
@@ -1165,7 +1165,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盖章",
-      "sort_index": 36,
+      "sort_index": 37,
       "created_at": "2026-08-27T18:28:14.553299",
       "updated_at": "2026-08-27T18:28:14.553299",
       "side": "both",
@@ -1198,7 +1198,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盖章",
-      "sort_index": 39,
+      "sort_index": 40,
       "created_at": "2026-08-27T18:34:03.826338",
       "updated_at": "2026-08-27T18:34:03.826338",
       "side": "both",
@@ -1231,7 +1231,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盖章",
-      "sort_index": 34,
+      "sort_index": 35,
       "created_at": "2026-08-27T18:42:37.374873",
       "updated_at": "2026-08-29T13:55:55.516196",
       "side": "both",
@@ -1264,9 +1264,9 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盖章",
-      "sort_index": 35,
+      "sort_index": 36,
       "created_at": "2026-08-27T18:43:39.335409",
-      "updated_at": "2026-08-29T13:56:41.367307",
+      "updated_at": "2026-09-14T15:39:00.479947",
       "side": "both",
       "pose_type": "joint",
       "left_joints": [
@@ -1279,13 +1279,13 @@
         0.2676604727261958
       ],
       "right_joints": [
-        -1.5127695087514872,
-        -1.4099617701364497,
-        1.1215380951295055,
-        -1.4957995799693933,
-        -1.4701019396628916,
-        -0.31684479700221524,
-        -0.055525789368256445
+        -1.5116314068596417,
+        -1.408926333104627,
+        1.1213570001753803,
+        -1.494988913733573,
+        -1.4321907762811776,
+        -0.32052468641745946,
+        -0.04431921998477062
       ],
       "velocity": 0.5,
       "acceleration": 0.3
@@ -1297,7 +1297,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盖章",
-      "sort_index": 40,
+      "sort_index": 41,
       "created_at": "2026-08-28T13:27:49.658739",
       "updated_at": "2026-09-07T11:14:31.548565",
       "side": "both",
@@ -1330,7 +1330,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盖章",
-      "sort_index": 41,
+      "sort_index": 42,
       "created_at": "2026-08-28T13:31:19.468953",
       "updated_at": "2026-08-28T13:37:36.830804",
       "side": "both",
@@ -1363,7 +1363,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盖章",
-      "sort_index": 30,
+      "sort_index": 31,
       "created_at": "2026-08-28T14:57:58.284947",
       "updated_at": "2026-08-28T14:57:58.284947",
       "side": "both",
@@ -1396,7 +1396,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盖章",
-      "sort_index": 42,
+      "sort_index": 43,
       "created_at": "2026-08-28T15:50:32.044484",
       "updated_at": "2026-08-28T15:51:16.327330",
       "side": "both",
@@ -1429,7 +1429,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盖章",
-      "sort_index": 43,
+      "sort_index": 44,
       "created_at": "2026-08-28T15:52:44.900950",
       "updated_at": "2026-08-28T16:49:21.439056",
       "side": "both",
@@ -1462,7 +1462,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盖章",
-      "sort_index": 44,
+      "sort_index": 45,
       "created_at": "2026-08-28T16:52:55.264512",
       "updated_at": "2026-08-28T16:52:55.264512",
       "side": "both",
@@ -1495,7 +1495,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒中4",
-      "sort_index": 45,
+      "sort_index": 46,
       "created_at": "2026-08-29T17:46:17.356819",
       "updated_at": "2026-08-29T17:53:57.466051",
       "side": "both",
@@ -1528,7 +1528,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒中4",
-      "sort_index": 46,
+      "sort_index": 47,
       "created_at": "2026-08-29T17:49:41.029390",
       "updated_at": "2026-09-07T12:35:28.442584",
       "side": "both",
@@ -1561,7 +1561,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒中4",
-      "sort_index": 47,
+      "sort_index": 48,
       "created_at": "2026-08-29T17:55:16.834349",
       "updated_at": "2026-09-07T12:35:56.351914",
       "side": "both",
@@ -1594,7 +1594,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒中4",
-      "sort_index": 48,
+      "sort_index": 49,
       "created_at": "2026-08-29T17:56:01.296352",
       "updated_at": "2026-08-29T19:24:45.012247",
       "side": "both",
@@ -1627,7 +1627,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒中3",
-      "sort_index": 50,
+      "sort_index": 51,
       "created_at": "2026-08-29T19:24:17.664828",
       "updated_at": "2026-09-07T12:33:17.367228",
       "side": "both",
@@ -1660,7 +1660,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒中3",
-      "sort_index": 49,
+      "sort_index": 50,
       "created_at": "2026-08-29T19:26:10.802925",
       "updated_at": "2026-08-29T19:26:10.802925",
       "side": "both",
@@ -1693,7 +1693,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒中3",
-      "sort_index": 51,
+      "sort_index": 52,
       "created_at": "2026-08-29T19:27:13.499016",
       "updated_at": "2026-09-07T12:33:47.911775",
       "side": "both",
@@ -1726,7 +1726,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒中3",
-      "sort_index": 52,
+      "sort_index": 53,
       "created_at": "2026-08-29T19:29:41.416104",
       "updated_at": "2026-08-29T19:31:22.569667",
       "side": "both",
@@ -1759,7 +1759,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒下4",
-      "sort_index": 53,
+      "sort_index": 54,
       "created_at": "2026-08-31T10:00:16.769561",
       "updated_at": "2026-09-07T12:05:29.739937",
       "side": "both",
@@ -1792,7 +1792,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒下4",
-      "sort_index": 54,
+      "sort_index": 55,
       "created_at": "2026-08-31T10:03:30.122414",
       "updated_at": "2026-09-07T12:07:15.155292",
       "side": "both",
@@ -1825,7 +1825,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒下4",
-      "sort_index": 55,
+      "sort_index": 56,
       "created_at": "2026-08-31T10:11:13.017538",
       "updated_at": "2026-09-07T12:07:50.481480",
       "side": "both",
@@ -1858,7 +1858,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒下4",
-      "sort_index": 56,
+      "sort_index": 57,
       "created_at": "2026-08-31T10:17:22.571221",
       "updated_at": "2026-09-07T12:10:51.126241",
       "side": "both",
@@ -1891,7 +1891,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒下3",
-      "sort_index": 57,
+      "sort_index": 58,
       "created_at": "2026-08-31T10:30:42.234755",
       "updated_at": "2026-09-07T11:59:11.059160",
       "side": "both",
@@ -1924,7 +1924,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒下3",
-      "sort_index": 58,
+      "sort_index": 59,
       "created_at": "2026-08-31T10:32:43.813299",
       "updated_at": "2026-09-07T11:58:45.944468",
       "side": "both",
@@ -1957,7 +1957,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒下3",
-      "sort_index": 59,
+      "sort_index": 60,
       "created_at": "2026-08-31T10:44:30.297791",
       "updated_at": "2026-09-07T12:00:11.451399",
       "side": "both",
@@ -1990,7 +1990,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒下3",
-      "sort_index": 60,
+      "sort_index": 61,
       "created_at": "2026-08-31T10:44:59.226526",
       "updated_at": "2026-08-31T10:44:59.226526",
       "side": "both",
@@ -2023,7 +2023,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒上4",
-      "sort_index": 61,
+      "sort_index": 62,
       "created_at": "2026-08-31T13:26:56.331825",
       "updated_at": "2026-08-31T13:31:23.828319",
       "side": "both",
@@ -2056,7 +2056,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒上4",
-      "sort_index": 62,
+      "sort_index": 63,
       "created_at": "2026-08-31T13:30:02.617806",
       "updated_at": "2026-09-07T12:37:05.686590",
       "side": "both",
@@ -2089,7 +2089,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒上4",
-      "sort_index": 63,
+      "sort_index": 64,
       "created_at": "2026-08-31T13:33:01.427586",
       "updated_at": "2026-09-07T12:37:29.210121",
       "side": "both",
@@ -2122,7 +2122,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒上4",
-      "sort_index": 64,
+      "sort_index": 65,
       "created_at": "2026-08-31T13:34:46.167571",
       "updated_at": "2026-08-31T13:38:05.573437",
       "side": "both",
@@ -2155,7 +2155,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "盲盒上4",
-      "sort_index": 65,
+      "sort_index": 66,
       "created_at": "2026-08-31T13:39:49.544591",
       "updated_at": "2026-08-31T13:39:49.544591",
       "side": "both",
@@ -2188,7 +2188,7 @@
       "category": "custom",
       "is_builtin": false,
       "group": "默认组",
-      "sort_index": 66,
+      "sort_index": 4,
       "created_at": "2026-09-04T01:08:25.132839",
       "updated_at": "2026-09-04T01:08:25.132839",
       "side": "both",
