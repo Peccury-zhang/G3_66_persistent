@@ -1,0 +1,272 @@
+{
+  "id": "b0eaa7ee",
+  "name": "测试2",
+  "description": "",
+  "category": "default",
+  "created_at": "2026-09-15T02:16:09.684639+00:00",
+  "updated_at": "2026-09-15T07:08:11.865150+00:00",
+  "root": {
+    "id": "node_1789443183123_45",
+    "type": "Sequence",
+    "params": {},
+    "children": [
+      {
+        "id": "node_1789443055953_42",
+        "type": "Parallel",
+        "params": {
+          "success_threshold": -1
+        },
+        "children": [
+          {
+            "id": "node_1789443019332_41",
+            "type": "GripperControl",
+            "params": {
+              "side": "left",
+              "action": "open",
+              "speed": 100
+            }
+          },
+          {
+            "id": "node_1789443072932_44",
+            "type": "GripperControl",
+            "params": {
+              "side": "right",
+              "action": "open",
+              "speed": 100
+            }
+          }
+        ]
+      },
+      {
+        "id": "node_1789442204212_19",
+        "type": "LightControl",
+        "params": {
+          "color": "purple"
+        }
+      },
+      {
+        "id": "node_1789442387839_25",
+        "type": "Parallel",
+        "params": {
+          "success_threshold": -1
+        },
+        "children": [
+          {
+            "id": "node_1789442161502_17",
+            "type": "PostureMoveTo",
+            "params": {
+              "motion_mode": 2,
+              "wait_for_reached": false,
+              "settle_time": 0.5,
+              "timeout": 30,
+              "pose_name": "4366d773"
+            }
+          },
+          {
+            "id": "node_1789442171312_18",
+            "type": "HeadControl",
+            "params": {
+              "point_name": "51b246c1",
+              "pitch_deg": 0,
+              "yaw_deg": 0.0054931640625,
+              "pitch_velocity_deg_s": 30,
+              "yaw_velocity_deg_s": 30,
+              "wait_for_reached": false,
+              "timeout": 30
+            }
+          }
+        ]
+      },
+      {
+        "id": "node_1789442537326_30",
+        "type": "ArmMoveJ",
+        "params": {
+          "side": "left",
+          "enable_mode": "joint_follow",
+          "pose_group": "盲盒下1",
+          "pose_name": "06a393f0",
+          "target_source": "preset",
+          "left_joints": "",
+          "right_joints": "",
+          "velocity": 0.3,
+          "acceleration": 0.3
+        }
+      },
+      {
+        "id": "node_1789442572698_31",
+        "type": "ArmMoveL",
+        "params": {
+          "side": "left",
+          "enable_mode": "joint_follow",
+          "pose_group": "盲盒下1",
+          "pose_name": "44cee5be",
+          "target_source": "preset",
+          "target_left": "",
+          "target_right": "",
+          "target_both": "",
+          "velocity": 0.2,
+          "acceleration": 0.2
+        }
+      },
+      {
+        "id": "node_1789442605140_32",
+        "type": "GripperControl",
+        "params": {
+          "side": "left",
+          "action": "close",
+          "speed": 100,
+          "object_name": "0da57291"
+        }
+      },
+      {
+        "id": "node_1789442710205_33",
+        "type": "Wait",
+        "params": {
+          "duration": 1
+        }
+      },
+      {
+        "id": "node_1789442748820_35",
+        "type": "ArmMoveJ",
+        "params": {
+          "side": "left",
+          "enable_mode": "joint_follow",
+          "pose_group": "盲盒下1",
+          "pose_name": "c78515d2",
+          "target_source": "preset",
+          "left_joints": "",
+          "right_joints": "",
+          "velocity": 0.3,
+          "acceleration": 0.3
+        }
+      },
+      {
+        "id": "node_1789442770446_36",
+        "type": "ArmMoveL",
+        "params": {
+          "side": "left",
+          "enable_mode": "joint_follow",
+          "pose_group": "盲盒下1",
+          "pose_name": "29d53f5a",
+          "target_source": "preset",
+          "target_left": "",
+          "target_right": "",
+          "target_both": "",
+          "velocity": 0.3,
+          "acceleration": 0.3
+        }
+      },
+      {
+        "id": "node_1789442837794_38",
+        "type": "ArmMoveJ",
+        "params": {
+          "side": "left",
+          "enable_mode": "joint_follow",
+          "pose_group": "盲盒放置",
+          "pose_name": "a161dacd",
+          "target_source": "preset",
+          "left_joints": "",
+          "right_joints": "",
+          "velocity": 0.3,
+          "acceleration": 0.3
+        }
+      }
+    ]
+  },
+  "program": [
+    {
+      "type": "PostureMoveTo",
+      "params": {
+        "motion_mode": 2,
+        "wait_for_reached": false,
+        "settle_time": 0.5,
+        "timeout": 30,
+        "pose_name": "48b3dfef"
+      },
+      "timeout": 30.0
+    },
+    {
+      "type": "HeadControl",
+      "params": {
+        "point_name": "a8560ea0",
+        "pitch_deg": 32.0086669921875,
+        "yaw_deg": -19.9896240234375,
+        "pitch_velocity_deg_s": 30,
+        "yaw_velocity_deg_s": 30,
+        "wait_for_reached": false,
+        "timeout": 30
+      },
+      "timeout": 30.0
+    },
+    {
+      "type": "Wait",
+      "params": {
+        "duration": 1
+      },
+      "timeout": null
+    }
+  ],
+  "editor_layout": {
+    "version": 1,
+    "nodes": {
+      "node_1789442161502_17": {
+        "x": 220,
+        "y": 720
+      },
+      "node_1789442171312_18": {
+        "x": 420,
+        "y": 720
+      },
+      "node_1789442204212_19": {
+        "x": 300,
+        "y": 460
+      },
+      "node_1789442387839_25": {
+        "x": 280,
+        "y": 580
+      },
+      "node_1789442537326_30": {
+        "x": 620,
+        "y": 800
+      },
+      "node_1789442572698_31": {
+        "x": 620,
+        "y": 920
+      },
+      "node_1789442605140_32": {
+        "x": 620,
+        "y": 1040
+      },
+      "node_1789442710205_33": {
+        "x": 620,
+        "y": 1160
+      },
+      "node_1789442748820_35": {
+        "x": 620,
+        "y": 1260
+      },
+      "node_1789442770446_36": {
+        "x": 620,
+        "y": 1380
+      },
+      "node_1789442837794_38": {
+        "x": 620,
+        "y": 1500
+      },
+      "node_1789443019332_41": {
+        "x": -60,
+        "y": 360
+      },
+      "node_1789443055953_42": {
+        "x": 40,
+        "y": 240
+      },
+      "node_1789443072932_44": {
+        "x": 140,
+        "y": 360
+      }
+    },
+    "annotations": []
+  },
+  "status": "completed"
+}

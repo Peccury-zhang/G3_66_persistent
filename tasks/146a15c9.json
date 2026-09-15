@@ -4,9 +4,9 @@
   "description": "",
   "category": "default",
   "created_at": "2026-09-02T06:22:12.745339+00:00",
-  "updated_at": "2026-09-14T06:40:56.387931+00:00",
+  "updated_at": "2026-09-15T07:27:05.394901+00:00",
   "root": {
-    "id": "node_1789190650241_20",
+    "id": "node_1789454399654_20",
     "type": "Sequence",
     "params": {},
     "children": [
@@ -92,7 +92,7 @@
                     },
                     "children": [
                       {
-                        "id": "node_1789190650238_5",
+                        "id": "node_1789454399651_5",
                         "type": "Sequence",
                         "params": {
                           "auto_wrap": true
@@ -116,7 +116,7 @@
                             },
                             "children": [
                               {
-                                "id": "node_1789190650238_1",
+                                "id": "node_1789454399651_1",
                                 "type": "Sequence",
                                 "params": {
                                   "auto_wrap": true
@@ -178,7 +178,7 @@
                                 },
                                 "children": [
                                   {
-                                    "id": "node_1789190650238_2",
+                                    "id": "node_1789454399651_2",
                                     "type": "Sequence",
                                     "params": {
                                       "auto_wrap": true
@@ -240,7 +240,7 @@
                                     },
                                     "children": [
                                       {
-                                        "id": "node_1789190650238_3",
+                                        "id": "node_1789454399651_3",
                                         "type": "Sequence",
                                         "params": {
                                           "auto_wrap": true
@@ -302,7 +302,7 @@
                                         },
                                         "children": [
                                           {
-                                            "id": "node_1789190650238_4",
+                                            "id": "node_1789454399651_4",
                                             "type": "Sequence",
                                             "params": {
                                               "auto_wrap": true
@@ -381,7 +381,7 @@
                         },
                         "children": [
                           {
-                            "id": "node_1789190650239_10",
+                            "id": "node_1789454399652_10",
                             "type": "Sequence",
                             "params": {
                               "auto_wrap": true
@@ -405,7 +405,7 @@
                                 },
                                 "children": [
                                   {
-                                    "id": "node_1789190650239_6",
+                                    "id": "node_1789454399652_6",
                                     "type": "Sequence",
                                     "params": {
                                       "auto_wrap": true
@@ -467,7 +467,7 @@
                                     },
                                     "children": [
                                       {
-                                        "id": "node_1789190650239_7",
+                                        "id": "node_1789454399652_7",
                                         "type": "Sequence",
                                         "params": {
                                           "auto_wrap": true
@@ -529,7 +529,7 @@
                                         },
                                         "children": [
                                           {
-                                            "id": "node_1789190650239_8",
+                                            "id": "node_1789454399652_8",
                                             "type": "Sequence",
                                             "params": {
                                               "auto_wrap": true
@@ -591,7 +591,7 @@
                                             },
                                             "children": [
                                               {
-                                                "id": "node_1789190650239_9",
+                                                "id": "node_1789454399652_9",
                                                 "type": "Sequence",
                                                 "params": {
                                                   "auto_wrap": true
@@ -670,7 +670,7 @@
                             },
                             "children": [
                               {
-                                "id": "node_1789190650240_13",
+                                "id": "node_1789454399653_13",
                                 "type": "Sequence",
                                 "params": {
                                   "auto_wrap": true
@@ -694,7 +694,7 @@
                                     },
                                     "children": [
                                       {
-                                        "id": "node_1789190650240_11",
+                                        "id": "node_1789454399653_11",
                                         "type": "Sequence",
                                         "params": {
                                           "auto_wrap": true
@@ -756,7 +756,7 @@
                                         },
                                         "children": [
                                           {
-                                            "id": "node_1789190650240_12",
+                                            "id": "node_1789454399653_12",
                                             "type": "Sequence",
                                             "params": {
                                               "auto_wrap": true
@@ -828,7 +828,7 @@
                     ]
                   },
                   {
-                    "id": "node_1789190650240_14",
+                    "id": "node_1789454399653_14",
                     "type": "Sequence",
                     "params": {
                       "auto_wrap": true
@@ -899,7 +899,7 @@
                     },
                     "children": [
                       {
-                        "id": "node_1789190650241_18",
+                        "id": "node_1789454399654_18",
                         "type": "Sequence",
                         "params": {
                           "auto_wrap": true
@@ -924,7 +924,7 @@
                             "params": {},
                             "children": [
                               {
-                                "id": "node_1789190650241_17",
+                                "id": "node_1789454399654_17",
                                 "type": "Sequence",
                                 "params": {
                                   "auto_wrap": true
@@ -982,7 +982,8 @@
                                         "夏林茂市长",
                                         "刘长余主任",
                                         "全宇宙最好看的邵雨琪女神",
-                                        "最帅气的方浩明先生"
+                                        "最帅气的方浩明先生",
+                                        "马帅先生"
                                       ],
                                       "output_display": "",
                                       "wait_timeout": 5,
@@ -999,7 +1000,7 @@
                                     },
                                     "children": [
                                       {
-                                        "id": "node_1789190650241_16",
+                                        "id": "node_1789454399654_16",
                                         "type": "Sequence",
                                         "params": {
                                           "auto_wrap": true
@@ -1035,7 +1036,7 @@
                                             },
                                             "children": [
                                               {
-                                                "id": "node_1789190650241_15",
+                                                "id": "node_1789454399653_15",
                                                 "type": "Sequence",
                                                 "params": {
                                                   "auto_wrap": true
@@ -1098,7 +1099,7 @@
                         ]
                       },
                       {
-                        "id": "node_1789190650241_19",
+                        "id": "node_1789454399654_19",
                         "type": "Sequence",
                         "params": {
                           "auto_wrap": true
@@ -1620,10 +1621,10 @@
       },
       {
         "id": "anno_1788431809222_4",
-        "x": 320,
-        "y": -180,
-        "width": 255,
-        "height": 231.00000000000023,
+        "x": 300,
+        "y": -200,
+        "width": 270.9150239483592,
+        "height": 249.9464570813802,
         "color": "#f59e0b",
         "note": "是否还连接着pad，如果连着就发送机器人正常。"
       },
