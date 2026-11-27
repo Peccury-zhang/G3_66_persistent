@@ -1,7 +1,7 @@
 {
   "type": "light_color",
   "version": "1.0",
-  "updated_at": "2026-09-15T15:25:54.113008",
+  "updated_at": "2026-10-24T17:41:34.018397",
   "points": [
     {
       "id": "off",
@@ -161,11 +161,11 @@
       "is_builtin": false,
       "sort_index": 10,
       "created_at": "2026-08-26T16:01:07.442639",
-      "updated_at": "2026-08-26T16:01:07.442639",
+      "updated_at": "2026-10-24T17:41:34.017055",
       "r": 211,
       "g": 203,
       "b": 175,
-      "quick_show": false,
+      "quick_show": true,
       "group": "默认组"
     },
     {

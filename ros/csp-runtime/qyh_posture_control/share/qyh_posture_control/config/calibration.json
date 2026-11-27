@@ -1,0 +1,10 @@
+{
+  "schema_version": 3,
+  "motors": [
+    {"logical_id":1,"can_id":3,"model":"R120","direction":-1,"gear_ratio":161,"min_angle_deg":-172,"max_angle_deg":172},
+    {"logical_id":2,"can_id":4,"model":"R120MAX","direction":-1,"gear_ratio":161,"min_angle_deg":-100,"max_angle_deg":15},
+    {"logical_id":3,"can_id":5,"model":"R120MAX","direction":1,"gear_ratio":161,"min_angle_deg":-10,"max_angle_deg":143},
+    {"logical_id":4,"can_id":6,"model":"R120MAX","direction":-1,"gear_ratio":161,"min_angle_deg":-54,"max_angle_deg":10}
+  ],
+  "task_limits":{"reference_frame":"base_link","controlled_frame":"C4","forward_limit_mm":350,"backward_limit_mm":500}
+}

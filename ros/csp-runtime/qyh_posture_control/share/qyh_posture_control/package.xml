@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>qyh_posture_control</name>
+  <version>0.1.0</version>
+  <description>Third-generation robot body posture controller for the four-motor folding waist mechanism.</description>
+  <maintainer email="robot@qyh.local">qyh</maintainer>
+  <license>Proprietary</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>rclcpp_components</depend>
+  <depend>qyh_canfd_msgs</depend>
+  <depend>qyh_canfd_device</depend>
+  <depend>qyh_posture_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>rclcpp_action</depend>
+  <depend>ament_index_cpp</depend>
+  <depend>urdf</depend>
+  <depend>eigen</depend>
+  <depend>nlohmann_json</depend>
+  <depend>openssl</depend>
+  <exec_depend>qyh_robot_des_g3</exec_depend>
+  <exec_depend>rclpy</exec_depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

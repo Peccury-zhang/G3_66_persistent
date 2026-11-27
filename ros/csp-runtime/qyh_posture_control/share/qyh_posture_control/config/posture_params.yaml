@@ -1,0 +1,28 @@
+posture_control_node:
+  ros__parameters:
+    # Real hardware requires the in-process transport; ROS is simulation only.
+    transport_mode: local
+    # Startup-only: 10 = 100 Hz (default), 5 = 200 Hz for comparison.
+    csp_target_period_ms: 10
+    # Motion supervision: default 100 Hz, optional 5 ms for the 200 Hz comparison.
+    csp_check_period_ms: 10
+    # Continuous follow only. Output-axis units, M1..M4 order for the allowed lag.
+    follow_speed_rpm: 8.0
+    follow_accel_rpm_s: 60.0
+    follow_lag_deg: [15.0, 15.0, 15.0, 15.0]
+    # Supported modes: csp, pp_refresh (periodic PP), pp_sync (SYNC only after handoff).
+    stationary_hold_mode: csp
+    # Independent powered hold after a continuous-follow stop with a live lease.
+    follow_stationary_hold_mode: pp_refresh
+    follow_pp_hold_confirm_ms: 150
+    pp_hold_confirm_ms: 100
+    pp_hold_refresh_ms: 100
+    pp_hold_drift_counts: 20
+    pp_can5_shadow_enabled: false
+    # All four axes: PP handoff accepts |input rpm| <= 3, confirmed PP holding <= 6.
+    # M1..M4: waist yaw, upper/middle/bottom folding joints.
+    device_ids: [3, 4, 5, 6]
+    expected_firmware: ["1.17.12", "1.17.13", "1.17.13", "1.17.13"]
+    # Keep empty paths out of overrides: defaults resolve the current user's
+    # persistent/posture/calibration.json and the installed G3 URDF. Startup only
+    # observes; no enable, reference-zero, ID or watchdog objects are written.

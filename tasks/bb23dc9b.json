@@ -1,0 +1,231 @@
+{
+  "id": "bb23dc9b",
+  "name": "switch_test",
+  "description": "",
+  "category": "default",
+  "created_at": "2026-10-19T08:21:03.161832+00:00",
+  "updated_at": "2026-10-21T08:36:06.291703+00:00",
+  "root": {
+    "id": "node_1792571766013_4",
+    "type": "Sequence",
+    "params": {},
+    "children": [
+      {
+        "id": "node_1792397919402_2",
+        "type": "ClearBlackboard",
+        "params": {}
+      },
+      {
+        "id": "node_1792564983096_5",
+        "type": "Wait",
+        "params": {
+          "duration": 3
+        }
+      },
+      {
+        "id": "node_1792397918530_1",
+        "type": "SetBlackboard",
+        "params": {
+          "entries": [
+            {
+              "key": "test",
+              "value": "aa"
+            }
+          ],
+          "key": "",
+          "value": ""
+        }
+      },
+      {
+        "id": "node_1792397965816_3",
+        "type": "SwitchCase",
+        "params": {
+          "cases": [
+            {
+              "id": "case_1",
+              "value": "aa"
+            },
+            {
+              "id": "case_2",
+              "value": "bb"
+            },
+            {
+              "id": "case_1792397980470_u0iwbzvr",
+              "value": "cc"
+            }
+          ],
+          "key": "test",
+          "default_index": null
+        },
+        "children": [
+          {
+            "id": "node_1792571766013_2",
+            "type": "Sequence",
+            "params": {
+              "auto_wrap": true
+            },
+            "children": [
+              {
+                "id": "node_1792398028087_4",
+                "type": "Wait",
+                "params": {
+                  "duration": 3
+                }
+              },
+              {
+                "id": "node_1792564562332_15",
+                "type": "FaceRecognition",
+                "params": {
+                  "similarity_threshold": 0.45,
+                  "topk_gap": 0.05,
+                  "target_names": [
+                    "万隆区长"
+                  ],
+                  "output_display": "",
+                  "wait_timeout": 10,
+                  "hold_seconds": 2
+                }
+              },
+              {
+                "id": "node_1792567840376_2",
+                "type": "LightControl",
+                "params": {
+                  "color": "red"
+                }
+              }
+            ]
+          },
+          {
+            "id": "node_1792571766013_3",
+            "type": "Sequence",
+            "params": {
+              "auto_wrap": true
+            },
+            "children": [
+              {
+                "id": "node_1792398036859_5",
+                "type": "Wait",
+                "params": {
+                  "duration": 5
+                }
+              },
+              {
+                "id": "node_1792571758288_1",
+                "type": "Wait",
+                "params": {
+                  "duration": 5
+                }
+              }
+            ]
+          },
+          {
+            "id": "node_1792398056030_6",
+            "type": "Wait",
+            "params": {
+              "duration": 5
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "program": [
+    {
+      "type": "ClearBlackboard",
+      "params": {},
+      "timeout": null
+    },
+    {
+      "type": "SetBlackboard",
+      "params": {
+        "entries": [
+          {
+            "key": "aa",
+            "value": "1"
+          }
+        ],
+        "key": "",
+        "value": ""
+      },
+      "timeout": null
+    },
+    {
+      "type": "Wait",
+      "params": {
+        "duration": 5
+      },
+      "timeout": null
+    },
+    {
+      "type": "Wait",
+      "params": {
+        "duration": 5
+      },
+      "timeout": null
+    },
+    {
+      "type": "Wait",
+      "params": {
+        "duration": 5
+      },
+      "timeout": null
+    }
+  ],
+  "editor_layout": {
+    "version": 1,
+    "nodes": {
+      "node_1792397919402_2": {
+        "x": 380,
+        "y": -30
+      },
+      "node_1792564983096_5": {
+        "x": 380,
+        "y": 110
+      },
+      "node_1792397918530_1": {
+        "x": 380,
+        "y": 250
+      },
+      "node_1792397965816_3": {
+        "x": 370,
+        "y": 390
+      },
+      "node_1792398028087_4": {
+        "x": 170,
+        "y": 560
+      },
+      "node_1792564562332_15": {
+        "x": 170,
+        "y": 710
+      },
+      "node_1792567840376_2": {
+        "x": 170,
+        "y": 850
+      },
+      "node_1792398036859_5": {
+        "x": 400,
+        "y": 560
+      },
+      "node_1792398056030_6": {
+        "x": 640,
+        "y": 560
+      },
+      "node_1792571758288_1": {
+        "x": 400,
+        "y": 710
+      }
+    },
+    "annotations": [
+      {
+        "id": "anno_1792568022671_1",
+        "x": 210,
+        "y": 80,
+        "width": 520.9712731066362,
+        "height": 295.18708605858865,
+        "color": "#f59e0b",
+        "note": ""
+      }
+    ]
+  },
+  "status": "failed"
+}

@@ -1,0 +1,121 @@
+{
+  "id": "63e075a2",
+  "name": "test底盘",
+  "description": "",
+  "category": "default",
+  "created_at": "2026-10-16T08:12:24.007610+00:00",
+  "updated_at": "2026-10-17T06:39:00.513860+00:00",
+  "root": {
+    "id": "node_1792209798502_1",
+    "type": "Sequence",
+    "params": {},
+    "children": [
+      {
+        "id": "node_1792207528409_1",
+        "type": "BaseParking",
+        "params": {
+          "max_attempts": 2
+        }
+      },
+      {
+        "id": "node_1792138204882_2",
+        "type": "BaseMoveRelative",
+        "params": {
+          "x": 0.2,
+          "y": -0.2,
+          "yaw": 0,
+          "straighten_after_done": false,
+          "timeout": 30
+        }
+      },
+      {
+        "id": "node_1792138471563_3",
+        "type": "BaseMoveTo",
+        "params": {
+          "navigation_mode": 0,
+          "max_speed": 0.3,
+          "timeout": 120,
+          "location": "map_2_node_1",
+          "station_id": 1,
+          "station_name": "导航点1（地图 2 / 点 1）",
+          "node_id": 1,
+          "map_id": 2
+        }
+      },
+      {
+        "id": "node_1792138485795_6",
+        "type": "BaseMoveTo",
+        "params": {
+          "navigation_mode": 1,
+          "max_speed": 0.3,
+          "timeout": 120,
+          "location": "map_2_node_3",
+          "station_id": 3,
+          "station_name": "导航点3（地图 2 / 点 3）",
+          "node_id": 3,
+          "map_id": 2
+        }
+      }
+    ]
+  },
+  "program": [
+    {
+      "type": "BaseMoveRelative",
+      "params": {
+        "x": 0.2,
+        "y": -0.2,
+        "yaw": 0,
+        "straighten_after_done": false,
+        "timeout": 30
+      },
+      "timeout": 30.0
+    },
+    {
+      "type": "BaseMoveTo",
+      "params": {
+        "navigation_mode": 0,
+        "max_speed": 0.3,
+        "timeout": 120,
+        "location": "station_1",
+        "station_id": 1,
+        "station_name": "导航点1"
+      },
+      "timeout": 120.0
+    },
+    {
+      "type": "BaseMoveTo",
+      "params": {
+        "navigation_mode": 1,
+        "max_speed": 0.3,
+        "timeout": 120,
+        "location": "station_3",
+        "station_id": 3,
+        "station_name": "导航点3"
+      },
+      "timeout": 120.0
+    }
+  ],
+  "editor_layout": {
+    "version": 1,
+    "nodes": {
+      "node_1792207528409_1": {
+        "x": 360,
+        "y": 220
+      },
+      "node_1792138204882_2": {
+        "x": 360,
+        "y": 340
+      },
+      "node_1792138471563_3": {
+        "x": 360,
+        "y": 460
+      },
+      "node_1792138485795_6": {
+        "x": 360,
+        "y": 580
+      }
+    },
+    "annotations": []
+  },
+  "status": "completed"
+}

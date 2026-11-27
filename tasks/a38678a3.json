@@ -1,0 +1,52 @@
+{
+  "id": "a38678a3",
+  "name": "提示测试",
+  "description": "",
+  "category": "default",
+  "created_at": "2026-10-21T08:36:51.094027+00:00",
+  "updated_at": "2026-10-22T03:41:22.154570+00:00",
+  "root": {
+    "id": "node_1792640481302_7",
+    "type": "Sequence",
+    "params": {},
+    "children": [
+      {
+        "id": "node_1792637535907_2",
+        "type": "BaseNavigationParams",
+        "params": {
+          "stop_distance": 0.04,
+          "safe_distance": 0.02
+        }
+      },
+      {
+        "id": "node_1792639539624_1",
+        "type": "Wait",
+        "params": {
+          "duration": 5
+        }
+      }
+    ]
+  },
+  "program": [
+    {
+      "type": "Sequence",
+      "params": {},
+      "timeout": null
+    }
+  ],
+  "editor_layout": {
+    "version": 1,
+    "nodes": {
+      "node_1792637535907_2": {
+        "x": 250,
+        "y": 130
+      },
+      "node_1792639539624_1": {
+        "x": 250,
+        "y": 330
+      }
+    },
+    "annotations": []
+  },
+  "status": "cancelled"
+}

@@ -1,0 +1,8 @@
+source;share/qyh_motor_runtime/hook/cmake_prefix_path.ps1
+source;share/qyh_motor_runtime/hook/cmake_prefix_path.dsv
+source;share/qyh_motor_runtime/hook/cmake_prefix_path.sh
+source;share/qyh_motor_runtime/local_setup.bash
+source;share/qyh_motor_runtime/local_setup.dsv
+source;share/qyh_motor_runtime/local_setup.ps1
+source;share/qyh_motor_runtime/local_setup.sh
+source;share/qyh_motor_runtime/local_setup.zsh

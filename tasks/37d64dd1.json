@@ -1,0 +1,21 @@
+{
+  "id": "37d64dd1",
+  "name": "请问地区AWE",
+  "description": "",
+  "category": "default",
+  "created_at": "2026-11-14T07:51:25.380871+00:00",
+  "updated_at": "2026-11-14T07:51:25.380871+00:00",
+  "root": {
+    "id": "root",
+    "type": "Sequence",
+    "params": {},
+    "children": []
+  },
+  "program": [
+    {
+      "type": "Sequence",
+      "params": {},
+      "timeout": null
+    }
+  ]
+}

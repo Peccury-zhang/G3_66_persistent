@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>qyh_motor_runtime</name>
+  <version>0.1.0</version>
+  <description>One hardware process with native CSP/CAN handoff and a ROS operation facade.</description>
+  <maintainer email="robot@qyh.local">qyh</maintainer>
+  <license>Proprietary</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+  <depend>ament_index_cpp</depend>
+  <depend>composition_interfaces</depend>
+  <depend>qyh_posture_control</depend>
+  <depend>qyh_head_control</depend>
+  <depend>qyh_canfd_device</depend>
+  <exec_depend>launch_ros</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

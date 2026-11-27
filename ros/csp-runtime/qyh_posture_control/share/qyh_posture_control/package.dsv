@@ -1,0 +1,11 @@
+source;share/qyh_posture_control/hook/cmake_prefix_path.ps1
+source;share/qyh_posture_control/hook/cmake_prefix_path.dsv
+source;share/qyh_posture_control/hook/cmake_prefix_path.sh
+source;share/qyh_posture_control/hook/ld_library_path_lib.ps1
+source;share/qyh_posture_control/hook/ld_library_path_lib.dsv
+source;share/qyh_posture_control/hook/ld_library_path_lib.sh
+source;share/qyh_posture_control/local_setup.bash
+source;share/qyh_posture_control/local_setup.dsv
+source;share/qyh_posture_control/local_setup.ps1
+source;share/qyh_posture_control/local_setup.sh
+source;share/qyh_posture_control/local_setup.zsh

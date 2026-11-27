@@ -1,0 +1,168 @@
+{
+  "id": "0edab7ca",
+  "name": "test折叠腰",
+  "description": "",
+  "category": "default",
+  "created_at": "2026-11-16T07:33:12.793364+00:00",
+  "updated_at": "2026-11-16T10:46:49.287537+00:00",
+  "root": {
+    "id": "node_1794823390778_2",
+    "type": "Parallel",
+    "params": {
+      "success_threshold": -1
+    },
+    "children": [
+      {
+        "id": "node_1794826008518_17",
+        "type": "Sequence",
+        "params": {
+          "auto_wrap": true
+        },
+        "children": [
+          {
+            "id": "node_1794814149751_1",
+            "type": "PostureMoveTo",
+            "params": {
+              "schema_version": 2,
+              "max_output_speed_rpm": 8,
+              "max_output_accel_rpm_s": 60,
+              "keep_pitch": false,
+              "wait_for_reached": true,
+              "timeout": 70,
+              "pose_name": "adea955d",
+              "x_mm": 174.0258736223068,
+              "z_mm": 527.3623890807743,
+              "pitch_deg": 0.02746582031249971,
+              "yaw_deg": 90,
+              "intent": "pose",
+              "model_version": "36eb33168f1e6e11231f887cf0497656c2311e5a8ef60bf0288b2bc0da6f503d",
+              "calibration_version": "d3fb388ab847399e0214f5f2f73e9430a3df734380eb0ed2a5fdd84bdc5d1c61"
+            }
+          },
+          {
+            "id": "node_1794814175353_2",
+            "type": "PostureMoveTo",
+            "params": {
+              "schema_version": 2,
+              "max_output_speed_rpm": 8,
+              "max_output_accel_rpm_s": 60,
+              "keep_pitch": false,
+              "wait_for_reached": true,
+              "timeout": 70,
+              "pose_name": "280c82cc",
+              "x_mm": 174.0258736223068,
+              "z_mm": 527.3623890807743,
+              "pitch_deg": 0.02746582031249971,
+              "yaw_deg": 90
+            }
+          }
+        ]
+      },
+      {
+        "id": "node_1794826008518_18",
+        "type": "Sequence",
+        "params": {
+          "auto_wrap": true
+        },
+        "children": [
+          {
+            "id": "node_1794823396325_3",
+            "type": "Wait",
+            "params": {
+              "duration": 2
+            }
+          },
+          {
+            "id": "node_1794823419500_4",
+            "type": "PostureStop",
+            "params": {
+              "mode": "exit",
+              "timeout": 5
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "program": [
+    {
+      "type": "PostureMoveTo",
+      "params": {
+        "schema_version": 2,
+        "max_output_speed_rpm": 8,
+        "max_output_accel_rpm_s": 60,
+        "keep_pitch": false,
+        "wait_for_reached": true,
+        "timeout": 70,
+        "pose_name": "adea955d",
+        "x_mm": 174.0258736223068,
+        "z_mm": 527.3623890807743,
+        "pitch_deg": 0.02746582031249971,
+        "yaw_deg": 90,
+        "intent": "pose",
+        "model_version": "36eb33168f1e6e11231f887cf0497656c2311e5a8ef60bf0288b2bc0da6f503d",
+        "calibration_version": "d3fb388ab847399e0214f5f2f73e9430a3df734380eb0ed2a5fdd84bdc5d1c61"
+      },
+      "timeout": 70.0
+    },
+    {
+      "type": "PostureMoveTo",
+      "params": {
+        "schema_version": 2,
+        "max_output_speed_rpm": 8,
+        "max_output_accel_rpm_s": 60,
+        "keep_pitch": false,
+        "wait_for_reached": true,
+        "timeout": 70,
+        "pose_name": "280c82cc",
+        "x_mm": 174.0258736223068,
+        "z_mm": 527.3623890807743,
+        "pitch_deg": 0.02746582031249971,
+        "yaw_deg": 90
+      },
+      "timeout": 70.0
+    },
+    {
+      "type": "Wait",
+      "params": {
+        "duration": 2
+      },
+      "timeout": null
+    },
+    {
+      "type": "PostureStop",
+      "params": {
+        "mode": "exit",
+        "timeout": 5
+      },
+      "timeout": 5.0
+    }
+  ],
+  "editor_layout": {
+    "version": 1,
+    "nodes": {
+      "node_1794823390778_2": {
+        "x": 260,
+        "y": 170
+      },
+      "node_1794814149751_1": {
+        "x": 400,
+        "y": 310
+      },
+      "node_1794814175353_2": {
+        "x": 400,
+        "y": 480
+      },
+      "node_1794823396325_3": {
+        "x": 140,
+        "y": 310
+      },
+      "node_1794823419500_4": {
+        "x": 150,
+        "y": 480
+      }
+    },
+    "annotations": []
+  },
+  "status": "failed"
+}

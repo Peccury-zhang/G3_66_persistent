@@ -1,0 +1,1472 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-1-g15f4949  Build Version: 1.6.7594.29634
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="ycrobot_rokea_v3">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.0579347909566667 8.15341150137548E-08 0.515031568965084"
+        rpy="0 0 0" />
+      <mass
+        value="162.240245422896" />
+      <inertia
+        ixx="33.3945854755105"
+        ixy="2.5384385722611E-05"
+        ixz="2.38015664528925"
+        iyy="34.5227821648758"
+        iyz="-3.19950818444953E-06"
+        izz="5.81397369235821" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="A1">
+    <inertial>
+      <origin
+        xyz="-2.4887402971796E-09 -0.0234281562989892 0.000156115391353351"
+        rpy="0 0 0" />
+      <mass
+        value="0.328754747820263" />
+      <inertia
+        ixx="0.000824031481599166"
+        ixy="2.18152269926139E-11"
+        ixz="-8.70913917561694E-11"
+        iyy="0.000643251014900419"
+        iyz="-0.000291609415570975"
+        izz="0.000329293640158301" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/A1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/A1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="A1"
+    type="revolute">
+    <origin
+      xyz="0.204 0.218 0.145"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="A1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.6"
+      upper="1.6"
+      effort="50"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="B1">
+    <inertial>
+      <origin
+        xyz="-3.33066907387547E-16 0 0"
+        rpy="0 0 0" />
+      <mass
+        value="1.08330662682928" />
+      <inertia
+        ixx="0.00174075506623848"
+        ixy="1.61971798233241E-19"
+        ixz="0"
+        iyy="0.0025725904128926"
+        iyz="-8.96050987658823E-20"
+        izz="0.00174075506623848" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/B1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/B1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="B1"
+    type="continuous">
+    <origin
+      xyz="0 0.00149999999999806 -0.075"
+      rpy="0 0 0" />
+    <parent
+      link="A1" />
+    <child
+      link="B1" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="A2">
+    <inertial>
+      <origin
+        xyz="2.48874226782547E-09 0.0234281562989874 0.000156115391353295"
+        rpy="0 0 0" />
+      <mass
+        value="0.328754747820263" />
+      <inertia
+        ixx="0.000824031481599168"
+        ixy="2.18152279175745E-11"
+        ixz="8.7091390467636E-11"
+        iyy="0.000643251014900421"
+        iyz="0.000291609415570976"
+        izz="0.000329293640158301" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/A2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/A2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="A2"
+    type="revolute">
+    <origin
+      xyz="0.204 -0.218 0.145"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="A2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.6"
+      upper="1.6"
+      effort="50"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="B2">
+    <inertial>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <mass
+        value="1.08330662682928" />
+      <inertia
+        ixx="0.00174075506623848"
+        ixy="-7.33225492877594E-19"
+        ixz="2.40741243048404E-34"
+        iyy="0.0025725904128926"
+        iyz="-2.22902278298959E-19"
+        izz="0.00174075506623848" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/B2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/B2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="B2"
+    type="continuous">
+    <origin
+      xyz="0 -0.0015 -0.0750000000000001"
+      rpy="0 0 0" />
+    <parent
+      link="A2" />
+    <child
+      link="B2" />
+    <axis
+      xyz="0 -1 0" />
+  </joint>
+  <link
+    name="A3">
+    <inertial>
+      <origin
+        xyz="-2.48874221231432E-09 -0.0234281562989873 0.000156115391353351"
+        rpy="0 0 0" />
+      <mass
+        value="0.328754747820263" />
+      <inertia
+        ixx="0.000824031481599166"
+        ixy="2.18152283467654E-11"
+        ixz="-8.70913902556389E-11"
+        iyy="0.000643251014900419"
+        iyz="-0.000291609415570975"
+        izz="0.000329293640158301" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/A3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/A3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="A3"
+    type="revolute">
+    <origin
+      xyz="-0.256 0.218 0.145"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="A3" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.6"
+      upper="1.6"
+      effort="50"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="B3">
+    <inertial>
+      <origin
+        xyz="-5.55111512312578E-17 2.77555756156289E-17 0"
+        rpy="0 0 0" />
+      <mass
+        value="1.08330662682928" />
+      <inertia
+        ixx="0.00174075506623848"
+        ixy="-5.56409678243716E-19"
+        ixz="3.37037740267766E-34"
+        iyy="0.0025725904128926"
+        iyz="-4.07147185470799E-19"
+        izz="0.00174075506623848" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/B3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/B3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="B3"
+    type="continuous">
+    <origin
+      xyz="0 0.00150000000000006 -0.075"
+      rpy="0 0 0" />
+    <parent
+      link="A3" />
+    <child
+      link="B3" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="A4">
+    <inertial>
+      <origin
+        xyz="2.48874237884777E-09 0.0234281562989873 0.000156115391353379"
+        rpy="0 0 0" />
+      <mass
+        value="0.328754747820263" />
+      <inertia
+        ixx="0.000824031481599166"
+        ixy="2.18152273392623E-11"
+        ixz="8.70913913570896E-11"
+        iyy="0.000643251014900419"
+        iyz="0.000291609415570975"
+        izz="0.000329293640158301" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/A4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/A4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="A4"
+    type="revolute">
+    <origin
+      xyz="-0.256 -0.218 0.145"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="A4" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.6"
+      upper="1.6"
+      effort="50"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="B4">
+    <inertial>
+      <origin
+        xyz="0 0 -1.38777878078145E-17"
+        rpy="0 0 0" />
+      <mass
+        value="1.08330662682928" />
+      <inertia
+        ixx="0.00174075506623848"
+        ixy="4.3186318825461E-20"
+        ixz="-4.81482486096809E-35"
+        iyy="0.0025725904128926"
+        iyz="-3.90128101247585E-19"
+        izz="0.00174075506623848" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/B4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/B4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="B4"
+    type="continuous">
+    <origin
+      xyz="0 -0.00149999999999995 -0.0750000000000001"
+      rpy="0 0 0" />
+    <parent
+      link="A4" />
+    <child
+      link="B4" />
+    <axis
+      xyz="0 -1 0" />
+  </joint>
+  <link
+    name="C1">
+    <inertial>
+      <origin
+        xyz="0.0697833061584617 3.42860613043941E-17 0"
+        rpy="0 0 0" />
+      <mass
+        value="2.10497251235193" />
+      <inertia
+        ixx="0.0277651181973546"
+        ixy="1.08858098901792E-17"
+        ixz="2.08723553098133E-18"
+        iyy="0.00945157097371422"
+        iyz="1.58293517182883E-18"
+        izz="0.029919453980079" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/C1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/C1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="C1"
+    type="prismatic">
+    <origin
+      xyz="0.0045 0 0.515"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="C1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="0"
+      upper="0.78"
+      effort="1500"
+      velocity="0.35" />
+  </joint>
+  <link
+    name="C2">
+    <inertial>
+      <origin
+        xyz="0.00871369242430398 -9.84138798034126E-07 0.201842344785175"
+        rpy="0 0 0" />
+      <mass
+        value="15.6989197440699" />
+      <inertia
+        ixx="0.290616795205553"
+        ixy="9.97205211629302E-07"
+        ixz="-0.00539820849131571"
+        iyy="0.279373453144299"
+        iyz="-4.963190691398E-06"
+        izz="0.0831916216872826" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/C2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/C2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="C2"
+    type="revolute">
+    <origin
+      xyz="0.104 0 0"
+      rpy="0 0 0" />
+    <parent
+      link="C1" />
+    <child
+      link="C2" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="0"
+      upper="1.5"
+      effort="200"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="L1">
+    <inertial>
+      <origin
+        xyz="0.000174235818958646 0.061809542635394 0.00560465949221445"
+        rpy="0 0 0" />
+      <mass
+        value="1.09498445692131" />
+      <inertia
+        ixx="0.00213832121273321"
+        ixy="-1.13274461809201E-06"
+        ixz="-4.2976570373461E-06"
+        iyy="0.0017520941527678"
+        iyz="-5.2743065305229E-05"
+        izz="0.0018142810618061" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/L1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/L1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="L1"
+    type="revolute">
+    <origin
+      xyz="0 0.1457 0.27"
+      rpy="0 0 0" />
+    <parent
+      link="C2" />
+    <child
+      link="L1" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-3.1"
+      upper="3.1"
+      effort="50"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="L2">
+    <inertial>
+      <origin
+        xyz="-1.97556979021629E-06 0.0953933603018967 -0.00574938369724132"
+        rpy="0 0 0" />
+      <mass
+        value="1.14471007312551" />
+      <inertia
+        ixx="0.00517263739877491"
+        ixy="-9.32090976954853E-08"
+        ixz="3.13028083839703E-08"
+        iyy="0.00219610791341072"
+        iyz="-0.000620364614671572"
+        izz="0.00437451923285631" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/L2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/L2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="L2"
+    type="revolute">
+    <origin
+      xyz="0 0.0713 0"
+      rpy="0 0 0" />
+    <parent
+      link="L1" />
+    <child
+      link="L2" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-2"
+      upper="2"
+      effort="30"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="L3">
+    <inertial>
+      <origin
+        xyz="0.00257885349392284 0.103805036693608 -0.00250697078525608"
+        rpy="0 0 0" />
+      <mass
+        value="1.54861449770851" />
+      <inertia
+        ixx="0.00615696421539906"
+        ixy="-0.000453410689685296"
+        ixz="2.94585680363735E-05"
+        iyy="0.00218541693604024"
+        iyz="0.000172450505422022"
+        izz="0.00600313741664062" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/L3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/L3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="L3"
+    type="revolute">
+    <origin
+      xyz="0 0.183 0"
+      rpy="0 0 0" />
+    <parent
+      link="L2" />
+    <child
+      link="L3" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-3.1"
+      upper="3.1"
+      effort="30"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="L4">
+    <inertial>
+      <origin
+        xyz="-0.0101191585822998 0.0743906222227432 0.00579546246499241"
+        rpy="0 0 0" />
+      <mass
+        value="0.682738621184187" />
+      <inertia
+        ixx="0.00207046440775926"
+        ixy="7.78355168886474E-05"
+        ixz="-3.9975880751628E-05"
+        iyy="0.00111640430699128"
+        iyz="0.000292873978363507"
+        izz="0.00168854067871595" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/L4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/L4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="L4"
+    type="revolute">
+    <origin
+      xyz="0.0105 0.149 0"
+      rpy="0 0 0" />
+    <parent
+      link="L3" />
+    <child
+      link="L4" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-1"
+      upper="2.5"
+      effort="30"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="L5">
+    <inertial>
+      <origin
+        xyz="0.00026623119862991 0.0490549988070359 0.00485027401769189"
+        rpy="0 0 0" />
+      <mass
+        value="0.670280735738739" />
+      <inertia
+        ixx="0.00132593428895988"
+        ixy="-6.75635170731883E-06"
+        ixz="8.79301565993606E-06"
+        iyy="0.000929632683518766"
+        iyz="-4.8915061392599E-05"
+        izz="0.00106408539492539" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/L5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/L5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="L5"
+    type="revolute">
+    <origin
+      xyz="-0.0105 0.14 0"
+      rpy="0 0 0" />
+    <parent
+      link="L4" />
+    <child
+      link="L5" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-3.1"
+      upper="3.1"
+      effort="15"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="L6">
+    <inertial>
+      <origin
+        xyz="0.00171689036659617 1.07619033451467E-06 -0.0339407384189353"
+        rpy="0 0 0" />
+      <mass
+        value="0.389620653411285" />
+      <inertia
+        ixx="0.000281175793020059"
+        ixy="-1.82307870340483E-08"
+        ixz="-2.68735387858076E-07"
+        iyy="0.000365038758025988"
+        iyz="1.20294981947572E-09"
+        izz="0.000376053201036422" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/L6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/L6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="L6"
+    type="revolute">
+    <origin
+      xyz="0 0.138 0.034"
+      rpy="0 0 0" />
+    <parent
+      link="L5" />
+    <child
+      link="L6" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="-1"
+      upper="1"
+      effort="15"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="L7">
+    <inertial>
+      <origin
+        xyz="0.0363951335475281 0.0505557749256725 -8.4218638931377E-05"
+        rpy="0 0 0" />
+      <mass
+        value="0.22659865959215" />
+      <inertia
+        ixx="0.000291656371500319"
+        ixy="-5.05183806334699E-05"
+        ixz="4.23854074429556E-07"
+        iyy="0.000298458778548925"
+        iyz="2.74667185806563E-07"
+        izz="0.000478784878525876" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/L7.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/L7.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="L7"
+    type="revolute">
+    <origin
+      xyz="-0.0409 0 -0.034"
+      rpy="0 0 0" />
+    <parent
+      link="L6" />
+    <child
+      link="L7" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.5"
+      upper="1.5"
+      effort="15"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="R1">
+    <inertial>
+      <origin
+        xyz="-0.000174235912321227 -0.061809542650704 0.00560465959077794"
+        rpy="0 0 0" />
+      <mass
+        value="1.09498445426531" />
+      <inertia
+        ixx="0.00213832120818612"
+        ixy="-1.13274380919922E-06"
+        ixz="4.29765260968356E-06"
+        iyy="0.00175209414408871"
+        iyz="5.27430646530283E-05"
+        izz="0.00181428105785706" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/R1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/R1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="R1"
+    type="revolute">
+    <origin
+      xyz="0 -0.1457 0.27"
+      rpy="0 0 0" />
+    <parent
+      link="C2" />
+    <child
+      link="R1" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-3.1"
+      upper="3.1"
+      effort="50"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="R2">
+    <inertial>
+      <origin
+        xyz="2.00695054994315E-06 -0.0953932746299452 -0.00574925843975349"
+        rpy="0 0 0" />
+      <mass
+        value="1.14471279447602" />
+      <inertia
+        ixx="0.0051726488978177"
+        ixy="-9.4507218355542E-08"
+        ixz="-3.33009344839548E-08"
+        iyy="0.00219611637696036"
+        iyz="0.000620359413176352"
+        izz="0.00437452327033127" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/R2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/R2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="R2"
+    type="revolute">
+    <origin
+      xyz="0 -0.0713 0"
+      rpy="0 0 0" />
+    <parent
+      link="R1" />
+    <child
+      link="R2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-2"
+      upper="2"
+      effort="50"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="R3">
+    <inertial>
+      <origin
+        xyz="0.00257888355406724 -0.10380540969314 -0.00250820099542781"
+        rpy="0 0 0" />
+      <mass
+        value="1.54860242766897" />
+      <inertia
+        ixx="0.00615680254061539"
+        ixy="0.000453422760117742"
+        ixz="2.95571280777444E-05"
+        iyy="0.00218545390300174"
+        iyz="-0.000172524139591306"
+        izz="0.0060030874541936" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/R3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/R3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="R3"
+    type="revolute">
+    <origin
+      xyz="0 -0.183 0"
+      rpy="0 0 0" />
+    <parent
+      link="R2" />
+    <child
+      link="R3" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-3.1"
+      upper="3.1"
+      effort="30"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="R4">
+    <inertial>
+      <origin
+        xyz="-0.0101187412585109 -0.0743901771643291 0.00579545880339238"
+        rpy="0 0 0" />
+      <mass
+        value="0.68273888223877" />
+      <inertia
+        ixx="0.00207042885715934"
+        ixy="-7.78452558666241E-05"
+        ixz="-3.99788936031638E-05"
+        iyy="0.001116383313107"
+        iyz="-0.000292854902200236"
+        izz="0.00168850979105247" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/R4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/R4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="R4"
+    type="revolute">
+    <origin
+      xyz="0.0105 -0.149 0"
+      rpy="0 0 0" />
+    <parent
+      link="R3" />
+    <child
+      link="R4" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1"
+      upper="2.5"
+      effort="30"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="R5">
+    <inertial>
+      <origin
+        xyz="0.000268876113200422 -0.0490643293813339 0.00485273496522109"
+        rpy="0 0 0" />
+      <mass
+        value="0.670388121507316" />
+      <inertia
+        ixx="0.00132662821964809"
+        ixy="6.84117908145969E-06"
+        ixz="8.70921524241108E-06"
+        iyy="0.000929794972131663"
+        iyz="4.9160225794787E-05"
+        izz="0.00106469595526395" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/R5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/R5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="R5"
+    type="revolute">
+    <origin
+      xyz="-0.0105 -0.14 0"
+      rpy="0 0 0" />
+    <parent
+      link="R4" />
+    <child
+      link="R5" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-3.1"
+      upper="3.1"
+      effort="15"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="R6">
+    <inertial>
+      <origin
+        xyz="0.00171601505876201 -1.1318076460487E-06 -0.0339410181287365"
+        rpy="0 0 0" />
+      <mass
+        value="0.38960940011401" />
+      <inertia
+        ixx="0.000281167314481766"
+        ixy="1.89000578002945E-08"
+        ixz="-2.64907221871594E-07"
+        iyy="0.000365025416418476"
+        iyz="2.72839453221967E-10"
+        izz="0.000376036946949201" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/R6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/R6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="R6"
+    type="revolute">
+    <origin
+      xyz="0 -0.138 0.034"
+      rpy="0 0 0" />
+    <parent
+      link="R5" />
+    <child
+      link="R6" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1"
+      upper="1"
+      effort="15"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="R7">
+    <inertial>
+      <origin
+        xyz="0.0363927776442917 -0.0505589198394427 -8.10157321583516E-05"
+        rpy="0 0 0" />
+      <mass
+        value="0.22659527398707" />
+      <inertia
+        ixx="0.000291651469999747"
+        ixy="5.05396818862471E-05"
+        ixz="4.12153785366507E-07"
+        iyy="0.000298449601820374"
+        iyz="-2.62010490091846E-07"
+        izz="0.000478767861919582" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/R7.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/R7.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="R7"
+    type="revolute">
+    <origin
+      xyz="-0.0409 0 -0.034"
+      rpy="0 0 0" />
+    <parent
+      link="R6" />
+    <child
+      link="R7" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="-1.5"
+      upper="1.5"
+      effort="15"
+      velocity="3.14" />
+  </joint>
+  <link
+    name="D1">
+    <inertial>
+      <origin
+        xyz="-0.0132005371647353 -3.14692501394399E-05 0"
+        rpy="0 0 0" />
+      <mass
+        value="0.0444745114984186" />
+      <inertia
+        ixx="2.52066178314226E-05"
+        ixy="1.98747810905686E-08"
+        ixz="7.6232965252887E-21"
+        iyy="4.52428728394251E-06"
+        iyz="4.10770137173508E-20"
+        izz="2.71352634360214E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/D1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://robot_description/ycrobot_rokea_v3/meshes/D1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="D1"
+    type="fixed">
+    <origin
+      xyz="0.141735404357343 0 0.491456497976785"
+      rpy="0 0.610865238198018 0" />
+    <parent
+      link="C2" />
+    <child
+      link="D1" />
+    <axis
+      xyz="0 0 0" />
+  </joint>
+</robot>

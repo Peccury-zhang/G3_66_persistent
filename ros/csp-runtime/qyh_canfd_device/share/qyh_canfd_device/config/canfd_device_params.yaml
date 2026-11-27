@@ -1,0 +1,39 @@
+# ZLG USBCANFD-200U proxy node parameters.
+# The node owns the USB device and exposes each channel through ROS topics:
+#   canfd_device/chN/tx
+#   canfd_device/chN/rx
+canfd_device_node:
+  ros__parameters:
+    device_index: 0
+    # Production commands use local admission; ROS topics are observation only.
+    accept_ros_tx: false
+
+    # Higher-throughput ROS/device bridge defaults for multiple devices.
+    qos_depth: 500
+    rx_batch_size: 256
+    # One RX worker polls both CAN and CANFD; sleep only when both are empty.
+    # 1 ms keeps margin against the 30 ms feedback limit and reduces CPU wakeups.
+    rx_idle_sleep_us: 1000
+    rx_no_channel_sleep_ms: 20
+    rx_receive_wait_ms: 0
+    # Record RX poll gaps, sleep lateness, SDK calls and delivery above this value.
+    io_slow_log_threshold_ms: 5
+    tx_pending_max: 256
+    # Bounded WBC queue. Requests are never saved or replayed after disconnect.
+    batch_tx_queue_capacity: 16
+
+    # Channel 0 (CAN1). G3 posture motors are connected here.
+    # Verified C# app: ISO CANFD, 1M/5M, adapter-side termination on.
+    # The ZLG SDK canfd_standard property uses 0 for ISO and 1 for Non-ISO.
+    ch0_enabled: true
+    ch0_abit_baud: 1000000
+    ch0_dbit_baud: 5000000
+    ch0_canfd_iso: true
+    ch0_termination: true
+
+    # Channel 1 (CAN2). Disabled on G3: waist motors are all on CAN1/ch0.
+    ch1_enabled: false
+    ch1_abit_baud: 1000000
+    ch1_dbit_baud: 5000000
+    ch1_canfd_iso: true
+    ch1_termination: true
