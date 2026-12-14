@@ -1,0 +1,384 @@
+{
+  "id": "67f5fa14",
+  "name": "任务2-if测试",
+  "description": "",
+  "category": "default",
+  "created_at": "2026-11-30T03:37:04.381428+00:00",
+  "updated_at": "2026-12-07T05:04:55.256340+00:00",
+  "root": {
+    "id": "node_1796619895069_1",
+    "type": "Sequence",
+    "params": {},
+    "children": [
+      {
+        "id": "node_1796016191288_2",
+        "type": "SetBlackboard",
+        "params": {
+          "entries": [
+            {
+              "key": "aa",
+              "value": "1"
+            },
+            {
+              "key": "bb",
+              "value": "3"
+            }
+          ],
+          "key": "",
+          "value": ""
+        }
+      },
+      {
+        "id": "node_1796455777889_6",
+        "type": "IfElseIf",
+        "params": {
+          "if_condition": {
+            "key": "bb",
+            "operator": "<",
+            "value": "2"
+          },
+          "elseif_branches": [
+            {
+              "id": "elseif_mxa3gd3v_1",
+              "condition": {
+                "condition_expression": {
+                  "type": "group",
+                  "operator": "and",
+                  "children": [
+                    {
+                      "type": "comparison",
+                      "blackboard_key": "bb",
+                      "operator": "==",
+                      "value": "3"
+                    },
+                    {
+                      "type": "comparison",
+                      "blackboard_key": "aa",
+                      "operator": "==",
+                      "value": "2"
+                    }
+                  ]
+                }
+              }
+            }
+          ],
+          "condition_pending": [
+            {
+              "type": "comparison",
+              "blackboard_key": "aa",
+              "operator": "==",
+              "value": "1"
+            },
+            {
+              "type": "comparison",
+              "blackboard_key": "bb",
+              "operator": "<",
+              "value": "2"
+            }
+          ]
+        },
+        "children": [
+          {
+            "id": "node_1796009745876_2",
+            "type": "Wait",
+            "params": {
+              "duration": 5
+            }
+          },
+          {
+            "id": "node_1796016177802_1",
+            "type": "Wait",
+            "params": {
+              "duration": 5
+            }
+          },
+          {
+            "id": "node_1796009748039_3",
+            "type": "Wait",
+            "params": {
+              "duration": 5
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "program": [
+    {
+      "type": "SetBlackboard",
+      "params": {
+        "entries": [
+          {
+            "key": "aa",
+            "value": "1"
+          },
+          {
+            "key": "bb",
+            "value": "3"
+          }
+        ],
+        "key": "",
+        "value": ""
+      },
+      "timeout": null
+    },
+    {
+      "type": "Wait",
+      "params": {
+        "duration": 5
+      },
+      "timeout": null
+    },
+    {
+      "type": "Wait",
+      "params": {
+        "duration": 5
+      },
+      "timeout": null
+    },
+    {
+      "type": "Wait",
+      "params": {
+        "duration": 5
+      },
+      "timeout": null
+    }
+  ],
+  "editor_layout": {
+    "version": 1,
+    "nodes": {
+      "node_1796016191288_2": {
+        "x": 320,
+        "y": -180
+      },
+      "node_1796009745876_2": {
+        "x": 90,
+        "y": 190
+      },
+      "node_1796016177802_1": {
+        "x": 320,
+        "y": 190
+      },
+      "node_1796009748039_3": {
+        "x": 570,
+        "y": 190
+      },
+      "node_1796123932913_1": {
+        "x": 870,
+        "y": -170
+      },
+      "node_1796123948394_2": {
+        "x": 1010,
+        "y": 140
+      },
+      "node_1796455777889_6": {
+        "x": 320,
+        "y": -10
+      },
+      "node_1796457494467_27": {
+        "x": 60,
+        "y": -290
+      }
+    },
+    "annotations": [
+      {
+        "id": "anno_1796123939577_1",
+        "x": 280,
+        "y": -180,
+        "width": 40,
+        "height": 88,
+        "color": "#e86a19",
+        "magnet": {
+          "kind": "startMagnet",
+          "host": "node_1796016191288_2",
+          "side": "left",
+          "order": 0
+        },
+        "note": ""
+      },
+      {
+        "id": "anno_1796123994159_2",
+        "x": 1210,
+        "y": 140,
+        "width": 40,
+        "height": 88,
+        "color": "#e86a19",
+        "magnet": {
+          "kind": "endMagnet",
+          "host": "node_1796123948394_2",
+          "side": "right",
+          "order": 0
+        },
+        "note": ""
+      }
+    ],
+    "magnetGraph": {
+      "nodes": [
+        {
+          "id": "node_1796016191288_2",
+          "type": "SetBlackboard",
+          "params": {
+            "entries": [
+              {
+                "key": "aa",
+                "value": "1"
+              },
+              {
+                "key": "bb",
+                "value": "3"
+              }
+            ],
+            "key": "",
+            "value": ""
+          }
+        },
+        {
+          "id": "node_1796009745876_2",
+          "type": "Wait",
+          "params": {
+            "duration": 5
+          }
+        },
+        {
+          "id": "node_1796016177802_1",
+          "type": "Wait",
+          "params": {
+            "duration": 5
+          }
+        },
+        {
+          "id": "node_1796009748039_3",
+          "type": "Wait",
+          "params": {
+            "duration": 5
+          }
+        },
+        {
+          "id": "node_1796123932913_1",
+          "type": "IfElseIf",
+          "params": {
+            "condition_pending": [],
+            "elseif_branches": [],
+            "if_condition": {}
+          }
+        },
+        {
+          "id": "node_1796123948394_2",
+          "type": "ArmMoveJ",
+          "params": {
+            "acceleration": 0.3,
+            "enable_mode": "joint_follow",
+            "left_joints": "",
+            "pose_group": "",
+            "pose_name": "",
+            "right_joints": "",
+            "side": "left",
+            "sync_stop": true,
+            "target_source": "manual",
+            "velocity": 0.5
+          }
+        },
+        {
+          "id": "node_1796455777889_6",
+          "type": "IfElseIf",
+          "params": {
+            "if_condition": {
+              "key": "bb",
+              "operator": "<",
+              "value": "2"
+            },
+            "elseif_branches": [
+              {
+                "id": "elseif_mxa3gd3v_1",
+                "condition": {
+                  "condition_expression": {
+                    "type": "group",
+                    "operator": "and",
+                    "children": [
+                      {
+                        "type": "comparison",
+                        "blackboard_key": "bb",
+                        "operator": "==",
+                        "value": "3"
+                      },
+                      {
+                        "type": "comparison",
+                        "blackboard_key": "aa",
+                        "operator": "==",
+                        "value": "2"
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "condition_pending": [
+              {
+                "type": "comparison",
+                "blackboard_key": "aa",
+                "operator": "==",
+                "value": "1"
+              },
+              {
+                "type": "comparison",
+                "blackboard_key": "bb",
+                "operator": "<",
+                "value": "2"
+              }
+            ]
+          }
+        },
+        {
+          "id": "node_1796457494467_27",
+          "type": "PythonCompute",
+          "params": {
+            "entrypoint": "main",
+            "inputs": {},
+            "output_key": "script.output",
+            "timeout": 10,
+            "max_log_lines": 500,
+            "capabilities": {}
+          }
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge_node_1796123932913_1_node_1796123948394_2",
+          "source": "node_1796123932913_1",
+          "target": "node_1796123948394_2",
+          "sourceHandle": "if",
+          "targetHandle": null
+        },
+        {
+          "id": "edge_node_1796016191288_2_node_1796455777889_6",
+          "source": "node_1796016191288_2",
+          "target": "node_1796455777889_6",
+          "sourceHandle": null,
+          "targetHandle": null
+        },
+        {
+          "id": "edge_node_1796455777889_6_node_1796009745876_2",
+          "source": "node_1796455777889_6",
+          "target": "node_1796009745876_2",
+          "sourceHandle": "if",
+          "targetHandle": null
+        },
+        {
+          "id": "edge_node_1796455777889_6_node_1796009748039_3",
+          "source": "node_1796455777889_6",
+          "target": "node_1796009748039_3",
+          "sourceHandle": "else",
+          "targetHandle": null
+        },
+        {
+          "id": "edge_node_1796455777889_6_node_1796016177802_1",
+          "source": "node_1796455777889_6",
+          "target": "node_1796016177802_1",
+          "sourceHandle": "elseif_mxa3gd3v_1",
+          "targetHandle": null
+        }
+      ]
+    }
+  },
+  "status": "cancelled"
+}

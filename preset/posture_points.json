@@ -1,7 +1,7 @@
 {
   "type": "posture_pose",
   "version": "2.0",
-  "updated_at": "2026-11-16T18:01:29.180948",
+  "updated_at": "2026-12-12T08:21:48.957641+00:00",
   "points": [
     {
       "id": "b4c96a11",
@@ -154,6 +154,99 @@
       "max_output_accel_rpm_s": 60.0,
       "keep_pitch": false,
       "group": "默认组"
+    },
+    {
+      "id": "abd9103b",
+      "name": "展示-验证-测试-高",
+      "description": "",
+      "category": "custom",
+      "is_builtin": false,
+      "sort_index": 6,
+      "created_at": "2026-12-12T08:21:48.957641+00:00",
+      "updated_at": "2026-12-12T08:21:48.957641+00:00",
+      "pitch_deg": 0.027465820312506068,
+      "x_mm": 58.8,
+      "yaw_deg": -89.99999999999999,
+      "z_mm": 737.36,
+      "schema_version": 2,
+      "reference_frame": "base_link",
+      "controlled_frame": "C4",
+      "model_version": "36eb33168f1e6e11231f887cf0497656c2311e5a8ef60bf0288b2bc0da6f503d",
+      "calibration_version": "d3fb388ab847399e0214f5f2f73e9430a3df734380eb0ed2a5fdd84bdc5d1c61",
+      "display_angles_deg": [
+        -89.99999999999997,
+        -42.73059785593994,
+        96.24461889102844,
+        -53.48655521477598
+      ],
+      "needs_revalidation": false,
+      "max_output_speed_rpm": 8.0,
+      "max_output_accel_rpm_s": 60.0,
+      "keep_pitch": false,
+      "group": "默认组",
+      "capture_source": "offline_wbc_plan"
+    },
+    {
+      "id": "6fc3ec1e",
+      "name": "展示-验证-测试-低",
+      "description": "",
+      "category": "custom",
+      "is_builtin": false,
+      "sort_index": 7,
+      "created_at": "2026-12-12T08:21:48.957641+00:00",
+      "updated_at": "2026-12-12T08:21:48.957641+00:00",
+      "x_mm": 174.5,
+      "z_mm": 527.3623890807743,
+      "pitch_deg": 0.02746582031249971,
+      "yaw_deg": 90.0,
+      "schema_version": 2,
+      "reference_frame": "base_link",
+      "controlled_frame": "C4",
+      "model_version": "36eb33168f1e6e11231f887cf0497656c2311e5a8ef60bf0288b2bc0da6f503d",
+      "calibration_version": "d3fb388ab847399e0214f5f2f73e9430a3df734380eb0ed2a5fdd84bdc5d1c61",
+      "display_angles_deg": [
+        89.99999999999999,
+        -79.50981981716366,
+        133.02334415751577,
+        -53.4860585200396
+      ],
+      "capture_source": "offline_wbc_plan",
+      "max_output_speed_rpm": 8.0,
+      "max_output_accel_rpm_s": 60.0,
+      "keep_pitch": false,
+      "needs_revalidation": false,
+      "group": "默认组"
+    },
+    {
+      "id": "53fb32c2",
+      "name": "展示-验证-最低-折叠",
+      "description": "",
+      "category": "custom",
+      "is_builtin": false,
+      "sort_index": 8,
+      "created_at": "2026-12-12T08:21:48.957641+00:00",
+      "updated_at": "2026-12-12T08:21:48.957641+00:00",
+      "pitch_deg": 0.02746582031249971,
+      "x_mm": 180.69,
+      "yaw_deg": -1.0088759906728369e-07,
+      "z_mm": 468.00637664138253,
+      "schema_version": 2,
+      "reference_frame": "base_link",
+      "controlled_frame": "C4",
+      "model_version": "36eb33168f1e6e11231f887cf0497656c2311e5a8ef60bf0288b2bc0da6f503d",
+      "calibration_version": "d3fb388ab847399e0214f5f2f73e9430a3df734380eb0ed2a5fdd84bdc5d1c61",
+      "display_angles_deg": [
+        -0.0,
+        -88.51621590799073,
+        142.0313178417474,
+        -53.48763611344419
+      ],
+      "needs_revalidation": false,
+      "max_output_speed_rpm": 8.0,
+      "max_output_accel_rpm_s": 60.0,
+      "keep_pitch": false,
+      "group": "默认组",
+      "capture_source": "offline_wbc_plan"
     }
   ]
 }

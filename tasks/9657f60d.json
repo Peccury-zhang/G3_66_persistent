@@ -1,0 +1,296 @@
+{
+  "id": "9657f60d",
+  "name": "任务11-磁铁",
+  "description": "",
+  "category": "default",
+  "created_at": "2026-12-04T05:21:12.618887+00:00",
+  "updated_at": "2026-12-05T07:46:26.440400+00:00",
+  "root": {
+    "id": "node_1796448923241_4",
+    "type": "Loop",
+    "params": {
+      "count": 0
+    },
+    "children": [
+      {
+        "id": "node_1796450510841_1",
+        "type": "Wait",
+        "params": {
+          "duration": 1
+        }
+      },
+      {
+        "id": "node_1796448837135_1",
+        "type": "ManualCount",
+        "params": {
+          "options": [
+            {
+              "id": "option_1",
+              "label": "2222"
+            },
+            {
+              "id": "option_2",
+              "label": "33333"
+            },
+            {
+              "id": "option_1796448856329_mf2p9cft",
+              "label": "4444"
+            }
+          ],
+          "topic": "选数字"
+        }
+      },
+      {
+        "id": "node_1796450551527_2",
+        "type": "Wait",
+        "params": {
+          "duration": 1
+        }
+      }
+    ]
+  },
+  "program": [
+    {
+      "type": "Wait",
+      "params": {
+        "duration": 1
+      },
+      "timeout": null
+    },
+    {
+      "type": "ManualCount",
+      "params": {
+        "options": [
+          {
+            "id": "option_1",
+            "label": "2222"
+          },
+          {
+            "id": "option_2",
+            "label": "33333"
+          },
+          {
+            "id": "option_1796448856329_mf2p9cft",
+            "label": "4444"
+          }
+        ],
+        "topic": "选数字"
+      },
+      "timeout": null
+    },
+    {
+      "type": "Wait",
+      "params": {
+        "duration": 1
+      },
+      "timeout": null
+    }
+  ],
+  "editor_layout": {
+    "version": 1,
+    "nodes": {
+      "node_1796448837135_1": {
+        "x": -60,
+        "y": 480
+      },
+      "node_1796448923241_4": {
+        "x": -60,
+        "y": 80
+      },
+      "node_1796448936652_5": {
+        "x": 300,
+        "y": 450
+      },
+      "node_1796450510841_1": {
+        "x": -60,
+        "y": 290
+      },
+      "node_1796450551527_2": {
+        "x": -60,
+        "y": 700
+      },
+      "node_1796450819378_7": {
+        "x": 420,
+        "y": 260
+      },
+      "node_1796455362610_2": {
+        "x": -500,
+        "y": 480
+      },
+      "node_1796456259571_21": {
+        "x": -350,
+        "y": 310
+      },
+      "node_1796456689613_22": {
+        "x": -360,
+        "y": 120
+      },
+      "node_1796456776648_23": {
+        "x": -525.3703089721866,
+        "y": -22.743604817993443
+      }
+    },
+    "annotations": [
+      {
+        "id": "anno_1796450557671_1",
+        "x": -450,
+        "y": 670,
+        "width": 40,
+        "height": 88,
+        "color": "#e86a19",
+        "magnet": {
+          "kind": "endMagnet"
+        },
+        "note": ""
+      },
+      {
+        "id": "anno_1796455526243_2",
+        "x": -100,
+        "y": 80,
+        "width": 40,
+        "height": 88,
+        "color": "#e86a19",
+        "magnet": {
+          "kind": "startMagnet",
+          "host": "node_1796448923241_4",
+          "side": "left",
+          "order": 0
+        },
+        "note": ""
+      },
+      {
+        "id": "anno_1796455578819_3",
+        "x": -460,
+        "y": 240,
+        "width": 40,
+        "height": 88,
+        "color": "#e86a19",
+        "magnet": {
+          "kind": "pauseMagnet"
+        },
+        "note": ""
+      }
+    ],
+    "magnetGraph": {
+      "nodes": [
+        {
+          "id": "node_1796448837135_1",
+          "type": "ManualCount",
+          "params": {
+            "options": [
+              {
+                "id": "option_1",
+                "label": "2222"
+              },
+              {
+                "id": "option_2",
+                "label": "33333"
+              },
+              {
+                "id": "option_1796448856329_mf2p9cft",
+                "label": "4444"
+              }
+            ],
+            "topic": "选数字"
+          }
+        },
+        {
+          "id": "node_1796448923241_4",
+          "type": "Loop",
+          "params": {
+            "count": 0
+          }
+        },
+        {
+          "id": "node_1796448936652_5",
+          "type": "Wait",
+          "params": {
+            "duration": 1
+          }
+        },
+        {
+          "id": "node_1796450510841_1",
+          "type": "Wait",
+          "params": {
+            "duration": 1
+          }
+        },
+        {
+          "id": "node_1796450551527_2",
+          "type": "Wait",
+          "params": {
+            "duration": 1
+          }
+        },
+        {
+          "id": "node_1796450819378_7",
+          "type": "TTSSpeak",
+          "params": {
+            "play": true,
+            "play_mode": "queue",
+            "text": "jsofajofjaosdfaofjfaosdfjaosifjaoisfjasofdjaslfjlasifdjliasfjlasifd",
+            "timeout": 120,
+            "voice": "",
+            "volume": -1,
+            "wait_complete": true
+          }
+        },
+        {
+          "id": "node_1796455362610_2",
+          "type": "GripperControl",
+          "params": {
+            "action": "open",
+            "object_name": "af23e0db",
+            "side": "left",
+            "speed": 100
+          }
+        },
+        {
+          "id": "node_1796456259571_21",
+          "type": "BaseMoveTo",
+          "params": {
+            "navigation_mode": 0,
+            "max_speed": 0.3,
+            "timeout": 120
+          }
+        },
+        {
+          "id": "node_1796456689613_22",
+          "type": "Loop",
+          "params": {
+            "count": 0
+          }
+        },
+        {
+          "id": "node_1796456776648_23",
+          "type": "WhileLoop",
+          "params": {}
+        }
+      ],
+      "edges": [
+        {
+          "id": "edge_node_1796448923241_4_node_1796450510841_1",
+          "source": "node_1796448923241_4",
+          "target": "node_1796450510841_1",
+          "sourceHandle": "children",
+          "targetHandle": null
+        },
+        {
+          "id": "edge_node_1796450510841_1_node_1796448837135_1",
+          "source": "node_1796450510841_1",
+          "target": "node_1796448837135_1",
+          "sourceHandle": null,
+          "targetHandle": null
+        },
+        {
+          "id": "edge_node_1796448837135_1_node_1796450551527_2",
+          "source": "node_1796448837135_1",
+          "target": "node_1796450551527_2",
+          "sourceHandle": null,
+          "targetHandle": null
+        }
+      ]
+    }
+  },
+  "status": "cancelled"
+}

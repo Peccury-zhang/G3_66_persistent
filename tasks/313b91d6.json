@@ -4,9 +4,9 @@
   "description": "11.27展示",
   "category": "default",
   "created_at": "2026-11-26T10:33:03.003296+00:00",
-  "updated_at": "2026-11-27T09:05:06.720191+00:00",
+  "updated_at": "2026-12-11T07:56:09.264386+00:00",
   "root": {
-    "id": "node_1795770306589_3",
+    "id": "node_1796975769025_13",
     "type": "Sequence",
     "params": {},
     "children": [
@@ -78,7 +78,7 @@
                 }
               },
               {
-                "id": "node_1795770306588_1",
+                "id": "node_1796975769025_9",
                 "type": "Sequence",
                 "params": {
                   "auto_wrap": true
@@ -96,16 +96,16 @@
                     "type": "PostureMoveTo",
                     "params": {
                       "schema_version": 2,
-                      "x_mm": 174.0258736223068,
-                      "z_mm": 527.3623890807743,
-                      "pitch_deg": 0.02746582031249971,
-                      "yaw_deg": 90,
+                      "x_mm": 66.03451456688143,
+                      "z_mm": 971.9999933765175,
+                      "pitch_deg": 0.02197265625,
+                      "yaw_deg": -8.071007702821847e-08,
                       "max_output_speed_rpm": 8,
                       "max_output_accel_rpm_s": 60,
                       "keep_pitch": false,
                       "wait_for_reached": true,
                       "timeout": 70,
-                      "pose_name": "5a27e2ea"
+                      "pose_name": "280c82cc"
                     }
                   }
                 ]
@@ -120,7 +120,7 @@
             },
             "children": [
               {
-                "id": "node_1795770306589_2",
+                "id": "node_1796975769025_10",
                 "type": "Sequence",
                 "params": {
                   "auto_wrap": true
@@ -138,16 +138,16 @@
                     "type": "PostureMoveTo",
                     "params": {
                       "schema_version": 2,
-                      "x_mm": 174.0258736223068,
-                      "z_mm": 527.3623890807743,
+                      "x_mm": 180.30318512815253,
+                      "z_mm": 468.00637664138253,
                       "pitch_deg": 0.02746582031249971,
-                      "yaw_deg": 90,
+                      "yaw_deg": -1.0088759906728369e-07,
                       "max_output_speed_rpm": 8,
                       "max_output_accel_rpm_s": 60,
                       "keep_pitch": false,
                       "wait_for_reached": true,
                       "timeout": 70,
-                      "pose_name": "65986f98"
+                      "pose_name": "adea955d"
                     }
                   }
                 ]
@@ -169,11 +169,116 @@
             ]
           },
           {
-            "id": "node_1795689515817_24",
-            "type": "Wait",
+            "id": "node_1796975713772_1",
+            "type": "Parallel",
             "params": {
-              "duration": 3
-            }
+              "success_threshold": -1
+            },
+            "children": [
+              {
+                "id": "node_1796975769025_11",
+                "type": "Sequence",
+                "params": {
+                  "auto_wrap": true
+                },
+                "children": [
+                  {
+                    "id": "node_1796975713772_2",
+                    "type": "Wait",
+                    "params": {
+                      "duration": 1
+                    }
+                  },
+                  {
+                    "id": "node_1796975713772_3",
+                    "type": "PostureMoveTo",
+                    "params": {
+                      "schema_version": 2,
+                      "x_mm": 174.0258736223068,
+                      "z_mm": 527.3623890807743,
+                      "pitch_deg": 0.02746582031249971,
+                      "yaw_deg": 90,
+                      "max_output_speed_rpm": 8,
+                      "max_output_accel_rpm_s": 60,
+                      "keep_pitch": false,
+                      "wait_for_reached": true,
+                      "timeout": 70,
+                      "pose_name": "5a27e2ea"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "node_1796975713772_4",
+                "type": "BaseMoveTo",
+                "params": {
+                  "navigation_mode": 1,
+                  "max_speed": 0.3,
+                  "timeout": 120,
+                  "location": "map_4_node_2",
+                  "node_id": 2,
+                  "station_id": 2,
+                  "map_id": 4,
+                  "station_name": "导航点2"
+                }
+              }
+            ]
+          },
+          {
+            "id": "node_1796975736309_5",
+            "type": "Parallel",
+            "params": {
+              "success_threshold": -1
+            },
+            "children": [
+              {
+                "id": "node_1796975769025_12",
+                "type": "Sequence",
+                "params": {
+                  "auto_wrap": true
+                },
+                "children": [
+                  {
+                    "id": "node_1796975736309_6",
+                    "type": "Wait",
+                    "params": {
+                      "duration": 1
+                    }
+                  },
+                  {
+                    "id": "node_1796975736309_7",
+                    "type": "PostureMoveTo",
+                    "params": {
+                      "schema_version": 2,
+                      "x_mm": 174.0258736223068,
+                      "z_mm": 527.3623890807743,
+                      "pitch_deg": 0.02746582031249971,
+                      "yaw_deg": 90,
+                      "max_output_speed_rpm": 8,
+                      "max_output_accel_rpm_s": 60,
+                      "keep_pitch": false,
+                      "wait_for_reached": true,
+                      "timeout": 70,
+                      "pose_name": "65986f98"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "node_1796975736309_8",
+                "type": "BaseMoveTo",
+                "params": {
+                  "navigation_mode": 1,
+                  "max_speed": 0.3,
+                  "timeout": 120,
+                  "location": "map_4_node_1",
+                  "node_id": 1,
+                  "station_id": 1,
+                  "map_id": 4,
+                  "station_name": "导航点1"
+                }
+              }
+            ]
           }
         ]
       }
@@ -243,6 +348,68 @@
       "type": "PostureMoveTo",
       "params": {
         "schema_version": 2,
+        "x_mm": 66.03451456688143,
+        "z_mm": 971.9999933765175,
+        "pitch_deg": 0.02197265625,
+        "yaw_deg": -8.071007702821847e-08,
+        "max_output_speed_rpm": 8,
+        "max_output_accel_rpm_s": 60,
+        "keep_pitch": false,
+        "wait_for_reached": true,
+        "timeout": 70,
+        "pose_name": "280c82cc"
+      },
+      "timeout": 70.0
+    },
+    {
+      "type": "Wait",
+      "params": {
+        "duration": 1
+      },
+      "timeout": null
+    },
+    {
+      "type": "PostureMoveTo",
+      "params": {
+        "schema_version": 2,
+        "x_mm": 180.30318512815253,
+        "z_mm": 468.00637664138253,
+        "pitch_deg": 0.02746582031249971,
+        "yaw_deg": -1.0088759906728369e-07,
+        "max_output_speed_rpm": 8,
+        "max_output_accel_rpm_s": 60,
+        "keep_pitch": false,
+        "wait_for_reached": true,
+        "timeout": 70,
+        "pose_name": "adea955d"
+      },
+      "timeout": 70.0
+    },
+    {
+      "type": "BaseMoveTo",
+      "params": {
+        "navigation_mode": 1,
+        "max_speed": 0.3,
+        "timeout": 120,
+        "location": "map_4_node_1",
+        "node_id": 1,
+        "station_id": 1,
+        "map_id": 4,
+        "station_name": "导航点1"
+      },
+      "timeout": 120.0
+    },
+    {
+      "type": "Wait",
+      "params": {
+        "duration": 1
+      },
+      "timeout": null
+    },
+    {
+      "type": "PostureMoveTo",
+      "params": {
+        "schema_version": 2,
         "x_mm": 174.0258736223068,
         "z_mm": 527.3623890807743,
         "pitch_deg": 0.02746582031249971,
@@ -255,6 +422,20 @@
         "pose_name": "5a27e2ea"
       },
       "timeout": 70.0
+    },
+    {
+      "type": "BaseMoveTo",
+      "params": {
+        "navigation_mode": 1,
+        "max_speed": 0.3,
+        "timeout": 120,
+        "location": "map_4_node_2",
+        "node_id": 2,
+        "station_id": 2,
+        "map_id": 4,
+        "station_name": "导航点2"
+      },
+      "timeout": 120.0
     },
     {
       "type": "Wait",
@@ -293,13 +474,6 @@
         "station_name": "导航点1"
       },
       "timeout": 120.0
-    },
-    {
-      "type": "Wait",
-      "params": {
-        "duration": 3
-      },
-      "timeout": null
     }
   ],
   "editor_layout": {
@@ -338,8 +512,8 @@
         "y": 720
       },
       "node_1795689410631_12": {
-        "x": 850,
-        "y": 440
+        "x": 810,
+        "y": 330
       },
       "node_1795689482224_19": {
         "x": 730,
@@ -353,9 +527,37 @@
         "x": 980,
         "y": 590
       },
-      "node_1795689515817_24": {
-        "x": 1250,
-        "y": 440
+      "node_1796975713772_1": {
+        "x": 1300,
+        "y": 330
+      },
+      "node_1796975713772_2": {
+        "x": 1220,
+        "y": 590
+      },
+      "node_1796975713772_3": {
+        "x": 1220,
+        "y": 740
+      },
+      "node_1796975713772_4": {
+        "x": 1470,
+        "y": 590
+      },
+      "node_1796975736309_5": {
+        "x": 1810,
+        "y": 340
+      },
+      "node_1796975736309_6": {
+        "x": 1730,
+        "y": 600
+      },
+      "node_1796975736309_7": {
+        "x": 1730,
+        "y": 750
+      },
+      "node_1796975736309_8": {
+        "x": 1980,
+        "y": 600
       }
     },
     "annotations": [
@@ -370,5 +572,5 @@
       }
     ]
   },
-  "status": "cancelled"
+  "status": "failed"
 }

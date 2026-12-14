@@ -1,0 +1,111 @@
+{
+  "id": "11fced2f",
+  "name": "任务3-break",
+  "description": "",
+  "category": "default",
+  "created_at": "2026-12-01T09:44:49.915776+00:00",
+  "updated_at": "2026-12-05T08:11:33.815916+00:00",
+  "root": {
+    "id": "node_1796458293123_6",
+    "type": "Sequence",
+    "params": {},
+    "children": [
+      {
+        "id": "node_1796458144351_1",
+        "type": "Wait",
+        "params": {
+          "duration": 1
+        }
+      },
+      {
+        "id": "node_1796189792861_5",
+        "type": "Loop",
+        "params": {
+          "count": 10
+        },
+        "children": [
+          {
+            "id": "node_1796209184848_1",
+            "type": "Wait",
+            "params": {
+              "duration": 1
+            }
+          },
+          {
+            "id": "node_1796190950891_1",
+            "type": "Wait",
+            "params": {
+              "duration": 3
+            }
+          },
+          {
+            "id": "node_1796458284102_5",
+            "type": "SubTask",
+            "params": {
+              "task_id": "313b91d6",
+              "task_id_name": "展示"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "program": [
+    {
+      "type": "Wait",
+      "params": {
+        "duration": 1
+      },
+      "timeout": null
+    },
+    {
+      "type": "Wait",
+      "params": {
+        "duration": 1
+      },
+      "timeout": null
+    },
+    {
+      "type": "Wait",
+      "params": {
+        "duration": 3
+      },
+      "timeout": null
+    },
+    {
+      "type": "SubTask",
+      "params": {
+        "task_id": "313b91d6",
+        "task_id_name": "展示"
+      },
+      "timeout": null
+    }
+  ],
+  "editor_layout": {
+    "version": 1,
+    "nodes": {
+      "node_1796189792861_5": {
+        "x": 130,
+        "y": -120
+      },
+      "node_1796209184848_1": {
+        "x": 130,
+        "y": 90
+      },
+      "node_1796190950891_1": {
+        "x": 130,
+        "y": 350
+      },
+      "node_1796458144351_1": {
+        "x": 130,
+        "y": -330
+      },
+      "node_1796458284102_5": {
+        "x": 130,
+        "y": 560
+      }
+    },
+    "annotations": []
+  },
+  "status": "cancelled"
+}

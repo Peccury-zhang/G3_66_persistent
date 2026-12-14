@@ -1,3 +1,0 @@
-source;share/qyh_canfd_device/environment/ament_prefix_path.sh
-source;share/qyh_canfd_device/environment/library_path.sh
-source;share/qyh_canfd_device/environment/path.sh

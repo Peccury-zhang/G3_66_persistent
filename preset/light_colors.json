@@ -1,7 +1,7 @@
 {
   "type": "light_color",
   "version": "1.0",
-  "updated_at": "2026-10-24T17:41:34.018397",
+  "updated_at": "2026-12-05T15:11:37.155564",
   "points": [
     {
       "id": "off",
@@ -14,7 +14,7 @@
       "b": 0,
       "quick_show": true,
       "created_at": "2026-08-26T15:58:49.831789",
-      "updated_at": "2026-08-26T15:58:49.831789",
+      "updated_at": "2026-12-05T15:11:34.291879",
       "sort_index": 0,
       "group": "默认组"
     },
@@ -29,7 +29,7 @@
       "b": 0,
       "quick_show": true,
       "created_at": "2026-08-26T15:58:49.831789",
-      "updated_at": "2026-08-26T15:58:49.831789",
+      "updated_at": "2026-12-05T15:11:37.155455",
       "sort_index": 1,
       "group": "默认组"
     },
